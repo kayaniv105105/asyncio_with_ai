@@ -46,3 +46,5 @@
 2026-10-17 11:51:25.853 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
 2026-10-17 11:52:45.918 [warning] [Decorations] CAPPING events from decorations provider vscode.git 4427
 2026-10-17 11:52:46.862 [warning] [Decorations] CAPPING events from decorations provider vscode.git 4427
+2026-10-17 11:56:44.531 [warning] [Decorations] CAPPING events from decorations provider vscode.git 4427
+2026-10-17 11:57:25.855 [warning] [Decorations] CAPPING events from decorations provider vscode.git 4427

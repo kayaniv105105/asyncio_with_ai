@@ -1,1 +1,2 @@
 2026-10-17 11:51:21.329 [info] Log level: Info
+2026-10-17 11:57:16.246 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_getCommitAuthor] Failed to get commit author for kayaniv105105/asyncio_with_ai/7a734d3094915e9511aec019d04c18571417b37f: TypeError: Cannot read properties of null (reading 'author')

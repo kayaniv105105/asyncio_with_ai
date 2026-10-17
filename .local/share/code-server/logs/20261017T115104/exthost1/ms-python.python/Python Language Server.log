@@ -5,3 +5,5 @@
 2026-10-17 11:51:25.849 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
 2026-10-17 11:51:25.850 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
 2026-10-17 11:51:26.202 [info] [Debug - 11:51:26 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (8:19)
+2026-10-17 11:57:18.376 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W2sZmlsZQ%3D%3D 
+2026-10-17 11:57:18.378 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 

@@ -41,3 +41,7 @@ Workspace folder /voc/work
 11:51:25.739 [info] Process Execution: /bin/python /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/pythonFiles/printJupyterDataDir.py
 11:51:25.973 [info] Kernel successfully started
 11:51:26.804 [error] Widget Error: Failed to access CDN https://unpkg.com/ after 0 attempt(s), TypeError: Failed to fetch
+11:57:14.654 [info] Dispose Kernel '~/W2_package/Demo/Week 2-3 Introduction to Asyncio.ipynb' associated with '~/W2_package/Demo/Week 2-3 Introduction to Asyncio.ipynb'
+11:57:18.458 [error] Widget Error: Failed to access CDN https://unpkg.com/ after 0 attempt(s), TypeError: Failed to fetch
+11:57:19.522 [warn] Failed to get activated env vars for /bin/python in 589ms
+11:57:19.527 [info] Process Execution: /bin/python -m pip list
