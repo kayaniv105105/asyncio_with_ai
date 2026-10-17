@@ -1,0 +1,67 @@
+[2026-10-10T05:16:10.556Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-10-10T05:16:10.557Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-10-10T05:16:10.573Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-10-10T05:16:10.573Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-10-10T05:16:10.573Z] info    - Authentication is disabled
+[2026-10-10T05:16:10.573Z] info    - Not serving HTTPS
+[2026-10-10T05:16:10.573Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[05:16:11] 
+
+
+
+
+[05:16:11] Extension host agent started.
+[05:16:11] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+[05:16:11] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+[05:16:18] [172.16.16.193][96ffdbc8][ManagementConnection] New connection established.
+[05:16:21] [172.16.16.193][b407e278][ExtensionHostConnection] New connection established.
+[05:16:21] [172.16.16.193][b407e278][ExtensionHostConnection] <100> Launched Extension Host Process.
+[05:47:24] [172.16.16.193][b407e278][ExtensionHostConnection] The client has reconnected.
+[06:02:25] [172.16.16.193][b407e278][ExtensionHostConnection] The client has reconnected.
+[06:03:14] [172.16.16.193][96ffdbc8][ManagementConnection] The client has reconnected.
+[06:18:29] [172.16.16.193][b407e278][ExtensionHostConnection] The client has reconnected.
+[06:37:54] [172.16.16.193][96ffdbc8][ManagementConnection] The client has reconnected.
+[2026-10-11T06:16:24.963Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-10-11T06:16:24.964Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-10-11T06:16:24.986Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-10-11T06:16:24.986Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-10-11T06:16:24.987Z] info    - Authentication is disabled
+[2026-10-11T06:16:24.987Z] info    - Not serving HTTPS
+[2026-10-11T06:16:24.987Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[06:16:25] 
+
+
+
+
+[06:16:25] Extension host agent started.
+[06:16:34] [172.16.14.1][30c99aa0][ManagementConnection] New connection established.
+[06:16:37] [172.16.14.1][d02d0952][ExtensionHostConnection] New connection established.
+[06:16:37] [172.16.14.1][d02d0952][ExtensionHostConnection] <97> Launched Extension Host Process.
+[07:54:50] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+[07:54:53] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+[07:55:04] [172.16.14.1][d02d0952][ExtensionHostConnection] The client has reconnected.
+[07:55:04] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+[07:56:34] [172.16.14.1][30c99aa0][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[08:37:06] [172.16.14.1][30c99aa0][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+[08:37:06] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+[08:37:07] [172.16.14.1][d02d0952][ExtensionHostConnection] The client has reconnected.
+[08:52:46] [172.16.14.1][30c99aa0][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[09:35:46] [172.16.14.1][30c99aa0][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+[09:35:46] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+[09:35:48] [172.16.14.1][d02d0952][ExtensionHostConnection] The client has reconnected.
+[2026-10-17T11:51:03.480Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-10-17T11:51:03.481Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-10-17T11:51:03.505Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-10-17T11:51:03.505Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-10-17T11:51:03.505Z] info    - Authentication is disabled
+[2026-10-17T11:51:03.505Z] info    - Not serving HTTPS
+[2026-10-17T11:51:03.505Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[11:51:04] 
+
+
+
+
+[11:51:04] Extension host agent started.
+[11:51:13] [172.16.3.1][089953d6][ManagementConnection] New connection established.
+[11:51:16] [172.16.3.1][4c33522f][ExtensionHostConnection] New connection established.
+[11:51:16] [172.16.3.1][4c33522f][ExtensionHostConnection] <83> Launched Extension Host Process.

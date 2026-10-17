@@ -1,0 +1,698 @@
+2026-10-10 05:18:25.941 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/Demo/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 05:18:25.941 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/Demo/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 05:18:26.320 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/Demo/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-14:55
+2026-10-10 05:18:27.409 [info] [Debug - 5:18:27 AM] no definitions found for name "module pydantic_extra_types" of type 'module' (15:5)
+2026-10-10 05:18:27.409 [info] [Debug - 5:18:27 AM] no definitions found for name "module currency_code" of type 'module' (15:26)
+2026-10-10 05:18:27.409 [info] [Debug - 5:18:27 AM] no definitions found for name "module Currency" of type 'module' (15:47)
+2026-10-10 05:18:27.410 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/Demo/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 05:18:27.421 [info] [Debug - 5:18:27 AM] no definitions found for name "BaseModel" of type 'statement' (2:11)
+2026-10-10 05:18:27.421 [info] [Debug - 5:18:27 AM] no definitions found for name "EmailStr" of type 'statement' (7:11)
+2026-10-10 05:18:27.424 [info] [Debug - 5:18:27 AM] no definitions found for name "Field" of type 'statement' (10:15)
+2026-10-10 05:18:27.424 [info] [Debug - 5:18:27 AM] no definitions found for name "ge" of type 'statement' (10:21)
+2026-10-10 05:18:27.424 [info] [Debug - 5:18:27 AM] no definitions found for name "description" of type 'statement' (10:27)
+2026-10-10 05:18:27.424 [info] [Debug - 5:18:27 AM] no definitions found for name "Optional" of type 'statement' (16:11)
+2026-10-10 05:18:27.424 [info] [Debug - 5:18:27 AM] no definitions found for name "Field" of type 'statement' (19:20)
+2026-10-10 05:18:27.424 [info] [Debug - 5:18:27 AM] no definitions found for name "ge" of type 'statement' (19:26)
+2026-10-10 05:18:27.424 [info] [Debug - 5:18:27 AM] no definitions found for name "description" of type 'statement' (19:34)
+2026-10-10 05:18:27.424 [info] [Debug - 5:18:27 AM] no definitions found for name "Currency" of type 'statement' (22:14)
+2026-10-10 05:18:27.424 [info] [Debug - 5:18:27 AM] no definitions found for name "field_validator" of type 'statement' (25:5)
+2026-10-10 05:18:27.437 [info] [Debug - 5:18:27 AM] no definitions found for name "module pydantic_extra_types" of type 'module' (15:5)
+2026-10-10 05:18:27.437 [info] [Debug - 5:18:27 AM] no definitions found for name "module currency_code" of type 'module' (15:26)
+2026-10-10 05:18:27.440 [info] [Debug - 5:18:27 AM] no definitions found for name "module Currency" of type 'module' (15:47)
+2026-10-10 05:18:34.667 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/Demo/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 05:18:34.669 [info] [Debug - 5:18:34 AM] no definitions found for name "BaseModel" of type 'statement' (2:11)
+2026-10-10 05:18:34.672 [info] [Debug - 5:18:34 AM] no definitions found for name "EmailStr" of type 'statement' (7:11)
+2026-10-10 05:18:34.672 [info] [Debug - 5:18:34 AM] no definitions found for name "Field" of type 'statement' (10:15)
+2026-10-10 05:18:34.672 [info] [Debug - 5:18:34 AM] no definitions found for name "ge" of type 'statement' (10:21)
+2026-10-10 05:18:34.672 [info] [Debug - 5:18:34 AM] no definitions found for name "description" of type 'statement' (10:27)
+2026-10-10 05:18:34.672 [info] [Debug - 5:18:34 AM] no definitions found for name "Optional" of type 'statement' (16:11)
+2026-10-10 05:18:34.675 [info] [Debug - 5:18:34 AM] no definitions found for name "Field" of type 'statement' (19:20)
+2026-10-10 05:18:34.676 [info] [Debug - 5:18:34 AM] no definitions found for name "ge" of type 'statement' (19:26)
+2026-10-10 05:18:34.676 [info] [Debug - 5:18:34 AM] no definitions found for name "description" of type 'statement' (19:34)
+2026-10-10 05:18:34.676 [info] [Debug - 5:18:34 AM] no definitions found for name "Currency" of type 'statement' (22:14)
+2026-10-10 05:18:34.676 [info] [Debug - 5:18:34 AM] no definitions found for name "field_validator" of type 'statement' (25:5)
+2026-10-10 05:18:43.267 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/Demo/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 05:20:04.457 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W2sZmlsZQ%3D%3D 
+2026-10-10 05:20:04.458 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-10 05:20:04.468 [info] [Debug - 5:20:04 AM] no definitions found for name "module pydantic_extra_types" of type 'module' (15:5)
+2026-10-10 05:20:04.468 [info] [Debug - 5:20:04 AM] no definitions found for name "module currency_code" of type 'module' (15:26)
+2026-10-10 05:20:04.468 [info] [Debug - 5:20:04 AM] no definitions found for name "module Currency" of type 'module' (15:47)
+2026-10-10 05:30:51.309 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W3sZmlsZQ%3D%3D 
+2026-10-10 05:30:51.313 [info] [Debug - 5:30:51 AM] no definitions found for name "BaseModel" of type 'statement' (2:11)
+2026-10-10 05:30:51.314 [info] [Debug - 5:30:51 AM] no definitions found for name "EmailStr" of type 'statement' (7:11)
+2026-10-10 05:30:51.314 [info] [Debug - 5:30:51 AM] no definitions found for name "Field" of type 'statement' (10:15)
+2026-10-10 05:30:51.314 [info] [Debug - 5:30:51 AM] no definitions found for name "ge" of type 'statement' (10:21)
+2026-10-10 05:30:51.314 [info] [Debug - 5:30:51 AM] no definitions found for name "description" of type 'statement' (10:27)
+2026-10-10 05:30:51.317 [info] [Debug - 5:30:51 AM] no definitions found for name "Optional" of type 'statement' (16:11)
+2026-10-10 05:30:51.317 [info] [Debug - 5:30:51 AM] no definitions found for name "Field" of type 'statement' (19:20)
+2026-10-10 05:30:51.317 [info] [Debug - 5:30:51 AM] no definitions found for name "ge" of type 'statement' (19:26)
+2026-10-10 05:30:51.317 [info] [Debug - 5:30:51 AM] no definitions found for name "description" of type 'statement' (19:34)
+2026-10-10 05:30:51.317 [info] [Debug - 5:30:51 AM] no definitions found for name "Currency" of type 'statement' (22:14)
+2026-10-10 05:30:51.317 [info] [Debug - 5:30:51 AM] no definitions found for name "field_validator" of type 'statement' (25:5)
+2026-10-10 05:30:54.929 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-10 05:31:02.370 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-10 05:31:02.372 [info] [Debug - 5:31:02 AM] no definitions found for name "pip" of type 'statement' (1:1)
+2026-10-10 05:31:02.374 [info] [Debug - 5:31:02 AM] no definitions found for name "install" of type 'statement' (1:5)
+2026-10-10 05:31:02.375 [info] [Debug - 5:31:02 AM] no definitions found for name "pydantic" of type 'statement' (1:13)
+2026-10-10 05:31:02.375 [info] [Debug - 5:31:02 AM] no definitions found for name "email" of type 'statement' (1:22)
+2026-10-10 05:31:02.375 [info] [Debug - 5:31:02 AM] no definitions found for name "pydantic" of type 'statement' (1:29)
+2026-10-10 05:31:02.375 [info] [Debug - 5:31:02 AM] no definitions found for name "extra" of type 'statement' (1:38)
+2026-10-10 05:31:02.375 [info] [Debug - 5:31:02 AM] no definitions found for name "types" of type 'statement' (1:44)
+2026-10-10 05:31:02.379 [info] [Debug - 5:31:02 AM] no definitions found for name "pycountry" of type 'statement' (1:50)
+2026-10-10 05:31:02.382 [info] [Debug - 5:31:02 AM] no definitions found for name "q" of type 'statement' (1:62)
+2026-10-10 05:31:22.267 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W3sZmlsZQ%3D%3D 
+2026-10-10 05:31:22.274 [info] [Debug - 5:31:22 AM] no definitions found for name "BaseModel" of type 'statement' (2:11)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "EmailStr" of type 'statement' (7:11)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "Field" of type 'statement' (10:15)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "ge" of type 'statement' (10:21)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "description" of type 'statement' (10:27)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "Optional" of type 'statement' (16:11)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "Field" of type 'statement' (19:20)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "ge" of type 'statement' (19:26)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "description" of type 'statement' (19:34)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "Currency" of type 'statement' (22:14)
+2026-10-10 05:31:22.277 [info] [Debug - 5:31:22 AM] no definitions found for name "field_validator" of type 'statement' (25:5)
+2026-10-10 05:31:26.478 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-10 05:31:26.479 [info] [Debug - 5:31:26 AM] no definitions found for name "pip" of type 'statement' (1:1)
+2026-10-10 05:31:26.482 [info] [Debug - 5:31:26 AM] no definitions found for name "install" of type 'statement' (1:5)
+2026-10-10 05:31:26.482 [info] [Debug - 5:31:26 AM] no definitions found for name "pydantic" of type 'statement' (1:13)
+2026-10-10 05:31:26.482 [info] [Debug - 5:31:26 AM] no definitions found for name "email" of type 'statement' (1:22)
+2026-10-10 05:31:26.486 [info] [Debug - 5:31:26 AM] no definitions found for name "pydantic" of type 'statement' (1:29)
+2026-10-10 05:31:26.486 [info] [Debug - 5:31:26 AM] no definitions found for name "extra" of type 'statement' (1:38)
+2026-10-10 05:31:26.486 [info] [Debug - 5:31:26 AM] no definitions found for name "types" of type 'statement' (1:44)
+2026-10-10 05:31:26.486 [info] [Debug - 5:31:26 AM] no definitions found for name "pycountry" of type 'statement' (1:50)
+2026-10-10 05:31:26.486 [info] [Debug - 5:31:26 AM] no definitions found for name "q" of type 'statement' (1:62)
+2026-10-10 05:31:44.969 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W5sZmlsZQ%3D%3D 
+2026-10-10 05:31:44.971 [info] [Debug - 5:31:44 AM] no definitions found for name "User" of type 'statement' (12:7)
+2026-10-10 05:31:45.176 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W2sZmlsZQ%3D%3D 
+2026-10-10 05:31:45.187 [info] [Debug - 5:31:45 AM] no definitions found for name "module pydantic_extra_types" of type 'module' (15:5)
+2026-10-10 05:31:45.188 [info] [Debug - 5:31:45 AM] no definitions found for name "module currency_code" of type 'module' (15:26)
+2026-10-10 05:31:45.188 [info] [Debug - 5:31:45 AM] no definitions found for name "module Currency" of type 'module' (15:47)
+2026-10-10 05:31:45.977 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-10 05:31:45.978 [info] [Debug - 5:31:45 AM] no definitions found for name "pip" of type 'statement' (1:1)
+2026-10-10 05:31:45.981 [info] [Debug - 5:31:45 AM] no definitions found for name "install" of type 'statement' (1:5)
+2026-10-10 05:31:45.981 [info] [Debug - 5:31:45 AM] no definitions found for name "pydantic" of type 'statement' (1:13)
+2026-10-10 05:31:45.981 [info] [Debug - 5:31:45 AM] no definitions found for name "email" of type 'statement' (1:22)
+2026-10-10 05:31:45.981 [info] [Debug - 5:31:45 AM] no definitions found for name "pydantic" of type 'statement' (1:29)
+2026-10-10 05:31:45.981 [info] [Debug - 5:31:45 AM] no definitions found for name "extra" of type 'statement' (1:38)
+2026-10-10 05:31:45.981 [info] [Debug - 5:31:45 AM] no definitions found for name "types" of type 'statement' (1:44)
+2026-10-10 05:31:45.981 [info] [Debug - 5:31:45 AM] no definitions found for name "pycountry" of type 'statement' (1:50)
+2026-10-10 05:31:45.981 [info] [Debug - 5:31:45 AM] no definitions found for name "q" of type 'statement' (1:62)
+2026-10-10 05:32:00.740 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W5sZmlsZQ%3D%3D 
+2026-10-10 05:32:00.741 [info] [Debug - 5:32:00 AM] no definitions found for name "User" of type 'statement' (12:7)
+2026-10-10 05:32:04.481 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W6sZmlsZQ%3D%3D 
+2026-10-10 05:32:04.482 [info] [Debug - 5:32:04 AM] no definitions found for name "name" of type 'statement' (1:5)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "user" of type 'statement' (1:11)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "email" of type 'statement' (1:16)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "user" of type 'statement' (1:23)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "age" of type 'statement' (1:28)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "user" of type 'statement' (1:33)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "accountid" of type 'statement' (1:38)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "user" of type 'statement' (1:49)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "phone" of type 'statement' (1:54)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "user" of type 'statement' (1:61)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "salary" of type 'statement' (1:66)
+2026-10-10 05:32:04.485 [info] [Debug - 5:32:04 AM] no definitions found for name "user" of type 'statement' (1:74)
+2026-10-10 05:32:04.488 [info] [Debug - 5:32:04 AM] no definitions found for name "currency" of type 'statement' (1:79)
+2026-10-10 05:32:05.863 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X10sZmlsZQ%3D%3D 
+2026-10-10 05:32:05.864 [info] [Debug - 5:32:05 AM] no definitions found for name "User" of type 'statement' (11:7)
+2026-10-10 05:32:11.789 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "79"
+
+2026-10-10 05:32:13.479 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X11sZmlsZQ%3D%3D 
+2026-10-10 05:32:13.480 [info] [Debug - 5:32:13 AM] no definitions found for name "name" of type 'statement' (1:5)
+2026-10-10 05:32:13.482 [info] [Debug - 5:32:13 AM] no definitions found for name "user" of type 'statement' (1:11)
+2026-10-10 05:32:13.482 [info] [Debug - 5:32:13 AM] no definitions found for name "email" of type 'statement' (1:16)
+2026-10-10 05:32:13.482 [info] [Debug - 5:32:13 AM] no definitions found for name "user" of type 'statement' (1:23)
+2026-10-10 05:32:13.482 [info] [Debug - 5:32:13 AM] no definitions found for name "age" of type 'statement' (1:28)
+2026-10-10 05:32:13.482 [info] [Debug - 5:32:13 AM] no definitions found for name "user" of type 'statement' (1:33)
+2026-10-10 05:32:13.482 [info] [Debug - 5:32:13 AM] no definitions found for name "accountid" of type 'statement' (1:38)
+2026-10-10 05:32:13.482 [info] [Debug - 5:32:13 AM] no definitions found for name "user" of type 'statement' (1:49)
+2026-10-10 05:32:13.482 [info] [Debug - 5:32:13 AM] no definitions found for name "phone" of type 'statement' (1:54)
+2026-10-10 05:32:13.482 [info] [Debug - 5:32:13 AM] no definitions found for name "user" of type 'statement' (1:61)
+2026-10-10 05:32:13.485 [info] [Debug - 5:32:13 AM] no definitions found for name "salary" of type 'statement' (1:66)
+2026-10-10 05:32:13.485 [info] [Debug - 5:32:13 AM] no definitions found for name "user" of type 'statement' (1:74)
+2026-10-10 05:32:13.485 [info] [Debug - 5:32:13 AM] no definitions found for name "currency" of type 'statement' (1:79)
+2026-10-10 05:32:21.164 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X13sZmlsZQ%3D%3D 
+2026-10-10 05:32:21.166 [info] [Debug - 5:32:21 AM] no definitions found for name "User" of type 'statement' (11:15)
+2026-10-10 05:32:21.168 [info] [Debug - 5:32:21 AM] no definitions found for name "ValidationError" of type 'statement' (12:7)
+2026-10-10 05:32:25.257 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X14sZmlsZQ%3D%3D 
+2026-10-10 05:32:26.761 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "90"
+
+2026-10-10 05:32:32.532 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X11sZmlsZQ%3D%3D 
+2026-10-10 05:32:32.533 [info] [Debug - 5:32:32 AM] no definitions found for name "name" of type 'statement' (1:5)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "user" of type 'statement' (1:11)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "email" of type 'statement' (1:16)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "user" of type 'statement' (1:23)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "age" of type 'statement' (1:28)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "user" of type 'statement' (1:33)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "accountid" of type 'statement' (1:38)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "user" of type 'statement' (1:49)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "phone" of type 'statement' (1:54)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "user" of type 'statement' (1:61)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "salary" of type 'statement' (1:66)
+2026-10-10 05:32:32.536 [info] [Debug - 5:32:32 AM] no definitions found for name "user" of type 'statement' (1:74)
+2026-10-10 05:32:32.540 [info] [Debug - 5:32:32 AM] no definitions found for name "currency" of type 'statement' (1:79)
+2026-10-10 05:32:32.774 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X10sZmlsZQ%3D%3D 
+2026-10-10 05:32:32.776 [info] [Debug - 5:32:32 AM] no definitions found for name "User" of type 'statement' (11:7)
+2026-10-10 05:32:33.329 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W6sZmlsZQ%3D%3D 
+2026-10-10 05:32:33.331 [info] [Debug - 5:32:33 AM] no definitions found for name "name" of type 'statement' (1:5)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "user" of type 'statement' (1:11)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "email" of type 'statement' (1:16)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "user" of type 'statement' (1:23)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "age" of type 'statement' (1:28)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "user" of type 'statement' (1:33)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "accountid" of type 'statement' (1:38)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "user" of type 'statement' (1:49)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "phone" of type 'statement' (1:54)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "user" of type 'statement' (1:61)
+2026-10-10 05:32:33.334 [info] [Debug - 5:32:33 AM] no definitions found for name "salary" of type 'statement' (1:66)
+2026-10-10 05:32:33.338 [info] [Debug - 5:32:33 AM] no definitions found for name "user" of type 'statement' (1:74)
+2026-10-10 05:32:33.338 [info] [Debug - 5:32:33 AM] no definitions found for name "currency" of type 'statement' (1:79)
+2026-10-10 05:32:34.146 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W5sZmlsZQ%3D%3D 
+2026-10-10 05:32:34.147 [info] [Debug - 5:32:34 AM] no definitions found for name "User" of type 'statement' (12:7)
+2026-10-10 05:32:35.018 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W3sZmlsZQ%3D%3D 
+2026-10-10 05:32:35.020 [info] [Debug - 5:32:35 AM] no definitions found for name "BaseModel" of type 'statement' (2:11)
+2026-10-10 05:32:35.022 [info] [Debug - 5:32:35 AM] no definitions found for name "EmailStr" of type 'statement' (7:11)
+2026-10-10 05:32:35.022 [info] [Debug - 5:32:35 AM] no definitions found for name "Field" of type 'statement' (10:15)
+2026-10-10 05:32:35.022 [info] [Debug - 5:32:35 AM] no definitions found for name "ge" of type 'statement' (10:21)
+2026-10-10 05:32:35.022 [info] [Debug - 5:32:35 AM] no definitions found for name "description" of type 'statement' (10:27)
+2026-10-10 05:32:35.022 [info] [Debug - 5:32:35 AM] no definitions found for name "Optional" of type 'statement' (16:11)
+2026-10-10 05:32:35.022 [info] [Debug - 5:32:35 AM] no definitions found for name "Field" of type 'statement' (19:20)
+2026-10-10 05:32:35.022 [info] [Debug - 5:32:35 AM] no definitions found for name "ge" of type 'statement' (19:26)
+2026-10-10 05:32:35.022 [info] [Debug - 5:32:35 AM] no definitions found for name "description" of type 'statement' (19:34)
+2026-10-10 05:32:35.022 [info] [Debug - 5:32:35 AM] no definitions found for name "Currency" of type 'statement' (22:14)
+2026-10-10 05:32:35.027 [info] [Debug - 5:32:35 AM] no definitions found for name "field_validator" of type 'statement' (25:5)
+2026-10-10 05:32:36.338 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W2sZmlsZQ%3D%3D 
+2026-10-10 05:32:36.348 [info] [Debug - 5:32:36 AM] no definitions found for name "module pydantic_extra_types" of type 'module' (15:5)
+2026-10-10 05:32:36.348 [info] [Debug - 5:32:36 AM] no definitions found for name "module currency_code" of type 'module' (15:26)
+2026-10-10 05:32:36.348 [info] [Debug - 5:32:36 AM] no definitions found for name "module Currency" of type 'module' (15:47)
+2026-10-10 05:32:42.018 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-10 05:32:42.020 [info] [Debug - 5:32:42 AM] no definitions found for name "pip" of type 'statement' (1:1)
+2026-10-10 05:32:42.023 [info] [Debug - 5:32:42 AM] no definitions found for name "install" of type 'statement' (1:5)
+2026-10-10 05:32:42.023 [info] [Debug - 5:32:42 AM] no definitions found for name "pydantic" of type 'statement' (1:13)
+2026-10-10 05:32:42.023 [info] [Debug - 5:32:42 AM] no definitions found for name "email" of type 'statement' (1:22)
+2026-10-10 05:32:42.023 [info] [Debug - 5:32:42 AM] no definitions found for name "pydantic" of type 'statement' (1:29)
+2026-10-10 05:32:42.023 [info] [Debug - 5:32:42 AM] no definitions found for name "extra" of type 'statement' (1:38)
+2026-10-10 05:32:42.023 [info] [Debug - 5:32:42 AM] no definitions found for name "types" of type 'statement' (1:44)
+2026-10-10 05:32:42.023 [info] [Debug - 5:32:42 AM] no definitions found for name "pycountry" of type 'statement' (1:50)
+2026-10-10 05:32:42.023 [info] [Debug - 5:32:42 AM] no definitions found for name "q" of type 'statement' (1:62)
+2026-10-10 05:37:43.203 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-10 05:37:43.204 [info] [Debug - 5:37:43 AM] no definitions found for name "pip" of type 'statement' (1:1)
+2026-10-10 05:37:43.204 [info] [Debug - 5:37:43 AM] no definitions found for name "install" of type 'statement' (1:5)
+2026-10-10 05:37:43.205 [info] [Debug - 5:37:43 AM] no definitions found for name "pydantic" of type 'statement' (1:13)
+2026-10-10 05:37:43.205 [info] [Debug - 5:37:43 AM] no definitions found for name "email" of type 'statement' (1:22)
+2026-10-10 05:37:43.205 [info] [Debug - 5:37:43 AM] no definitions found for name "pydantic" of type 'statement' (1:29)
+2026-10-10 05:37:43.205 [info] [Debug - 5:37:43 AM] no definitions found for name "extra" of type 'statement' (1:38)
+2026-10-10 05:37:43.205 [info] [Debug - 5:37:43 AM] no definitions found for name "types" of type 'statement' (1:44)
+2026-10-10 05:37:43.206 [info] [Debug - 5:37:43 AM] no definitions found for name "pycountry" of type 'statement' (1:50)
+2026-10-10 05:37:43.206 [info] [Debug - 5:37:43 AM] no definitions found for name "q" of type 'statement' (1:62)
+2026-10-10 05:37:46.850 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-10 05:40:58.324 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W5sZmlsZQ%3D%3D 
+2026-10-10 05:40:58.326 [info] [Debug - 5:40:58 AM] no definitions found for name "User" of type 'statement' (12:7)
+2026-10-10 05:43:14.147 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W2sZmlsZQ%3D%3D 
+2026-10-10 05:43:14.159 [info] [Debug - 5:43:14 AM] no definitions found for name "module pydantic_extra_types" of type 'module' (15:5)
+2026-10-10 05:43:14.159 [info] [Debug - 5:43:14 AM] no definitions found for name "module currency_code" of type 'module' (15:26)
+2026-10-10 05:43:14.159 [info] [Debug - 5:43:14 AM] no definitions found for name "module Currency" of type 'module' (15:47)
+2026-10-10 05:43:21.419 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W5sZmlsZQ%3D%3D 
+2026-10-10 05:43:21.421 [info] [Debug - 5:43:21 AM] no definitions found for name "User" of type 'statement' (12:7)
+2026-10-10 05:43:22.565 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W6sZmlsZQ%3D%3D 
+2026-10-10 05:43:22.566 [info] [Debug - 5:43:22 AM] no definitions found for name "name" of type 'statement' (1:5)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "user" of type 'statement' (1:11)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "email" of type 'statement' (1:16)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "user" of type 'statement' (1:23)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "age" of type 'statement' (1:28)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "user" of type 'statement' (1:33)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "accountid" of type 'statement' (1:38)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "user" of type 'statement' (1:49)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "phone" of type 'statement' (1:54)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "user" of type 'statement' (1:61)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "salary" of type 'statement' (1:66)
+2026-10-10 05:43:22.568 [info] [Debug - 5:43:22 AM] no definitions found for name "user" of type 'statement' (1:74)
+2026-10-10 05:43:22.572 [info] [Debug - 5:43:22 AM] no definitions found for name "currency" of type 'statement' (1:79)
+2026-10-10 05:44:23.690 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W6sZmlsZQ%3D%3D 
+2026-10-10 05:44:23.692 [info] [Debug - 5:44:23 AM] no definitions found for name "name" of type 'statement' (1:5)
+2026-10-10 05:44:23.692 [info] [Debug - 5:44:23 AM] no definitions found for name "user" of type 'statement' (1:11)
+2026-10-10 05:44:23.692 [info] [Debug - 5:44:23 AM] no definitions found for name "email" of type 'statement' (1:16)
+2026-10-10 05:44:23.692 [info] [Debug - 5:44:23 AM] no definitions found for name "user" of type 'statement' (1:23)
+2026-10-10 05:44:23.692 [info] [Debug - 5:44:23 AM] no definitions found for name "age" of type 'statement' (1:28)
+2026-10-10 05:44:23.692 [info] [Debug - 5:44:23 AM] no definitions found for name "user" of type 'statement' (1:33)
+2026-10-10 05:44:23.693 [info] [Debug - 5:44:23 AM] no definitions found for name "accountid" of type 'statement' (1:38)
+2026-10-10 05:44:23.693 [info] [Debug - 5:44:23 AM] no definitions found for name "user" of type 'statement' (1:49)
+2026-10-10 05:44:23.693 [info] [Debug - 5:44:23 AM] no definitions found for name "phone" of type 'statement' (1:54)
+2026-10-10 05:44:23.693 [info] [Debug - 5:44:23 AM] no definitions found for name "user" of type 'statement' (1:61)
+2026-10-10 05:44:23.693 [info] [Debug - 5:44:23 AM] no definitions found for name "salary" of type 'statement' (1:66)
+2026-10-10 05:44:23.693 [info] [Debug - 5:44:23 AM] no definitions found for name "user" of type 'statement' (1:74)
+2026-10-10 05:44:23.693 [info] [Debug - 5:44:23 AM] no definitions found for name "currency" of type 'statement' (1:79)
+2026-10-10 05:45:46.546 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X10sZmlsZQ%3D%3D 
+2026-10-10 05:45:46.548 [info] [Debug - 5:45:46 AM] no definitions found for name "User" of type 'statement' (11:7)
+2026-10-10 05:45:48.086 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X11sZmlsZQ%3D%3D 
+2026-10-10 05:45:48.087 [info] [Debug - 5:45:48 AM] no definitions found for name "name" of type 'statement' (1:5)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "user" of type 'statement' (1:11)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "email" of type 'statement' (1:16)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "user" of type 'statement' (1:23)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "age" of type 'statement' (1:28)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "user" of type 'statement' (1:33)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "accountid" of type 'statement' (1:38)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "user" of type 'statement' (1:49)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "phone" of type 'statement' (1:54)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "user" of type 'statement' (1:61)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "salary" of type 'statement' (1:66)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "user" of type 'statement' (1:74)
+2026-10-10 05:45:48.090 [info] [Debug - 5:45:48 AM] no definitions found for name "currency" of type 'statement' (1:79)
+2026-10-10 05:46:33.001 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X13sZmlsZQ%3D%3D 
+2026-10-10 05:46:33.002 [info] [Debug - 5:46:33 AM] no definitions found for name "User" of type 'statement' (11:15)
+2026-10-10 05:46:33.005 [info] [Debug - 5:46:33 AM] no definitions found for name "ValidationError" of type 'statement' (12:7)
+2026-10-10 05:47:18.935 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X14sZmlsZQ%3D%3D 
+2026-10-10 05:55:14.774 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X11sZmlsZQ%3D%3D 
+2026-10-10 05:55:14.775 [info] [Debug - 5:55:14 AM] no definitions found for name "name" of type 'statement' (1:5)
+2026-10-10 05:55:14.775 [info] [Debug - 5:55:14 AM] no definitions found for name "user" of type 'statement' (1:11)
+2026-10-10 05:55:14.776 [info] [Debug - 5:55:14 AM] no definitions found for name "email" of type 'statement' (1:16)
+2026-10-10 05:55:14.776 [info] [Debug - 5:55:14 AM] no definitions found for name "user" of type 'statement' (1:23)
+2026-10-10 05:55:14.776 [info] [Debug - 5:55:14 AM] no definitions found for name "age" of type 'statement' (1:28)
+2026-10-10 05:55:14.776 [info] [Debug - 5:55:14 AM] no definitions found for name "user" of type 'statement' (1:33)
+2026-10-10 05:55:14.776 [info] [Debug - 5:55:14 AM] no definitions found for name "accountid" of type 'statement' (1:38)
+2026-10-10 05:55:14.776 [info] [Debug - 5:55:14 AM] no definitions found for name "user" of type 'statement' (1:49)
+2026-10-10 05:55:14.776 [info] [Debug - 5:55:14 AM] no definitions found for name "phone" of type 'statement' (1:54)
+2026-10-10 05:55:14.776 [info] [Debug - 5:55:14 AM] no definitions found for name "user" of type 'statement' (1:61)
+2026-10-10 05:55:14.777 [info] [Debug - 5:55:14 AM] no definitions found for name "salary" of type 'statement' (1:66)
+2026-10-10 05:55:14.777 [info] [Debug - 5:55:14 AM] no definitions found for name "user" of type 'statement' (1:74)
+2026-10-10 05:55:14.777 [info] [Debug - 5:55:14 AM] no definitions found for name "currency" of type 'statement' (1:79)
+2026-10-10 05:55:14.857 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#X10sZmlsZQ%3D%3D 
+2026-10-10 05:55:14.858 [info] [Debug - 5:55:14 AM] no definitions found for name "User" of type 'statement' (11:7)
+2026-10-10 05:55:15.575 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W6sZmlsZQ%3D%3D 
+2026-10-10 05:55:15.576 [info] [Debug - 5:55:15 AM] no definitions found for name "name" of type 'statement' (1:5)
+2026-10-10 05:55:15.579 [info] [Debug - 5:55:15 AM] no definitions found for name "user" of type 'statement' (1:11)
+2026-10-10 05:55:15.579 [info] [Debug - 5:55:15 AM] no definitions found for name "email" of type 'statement' (1:16)
+2026-10-10 05:55:15.579 [info] [Debug - 5:55:15 AM] no definitions found for name "user" of type 'statement' (1:23)
+2026-10-10 05:55:15.579 [info] [Debug - 5:55:15 AM] no definitions found for name "age" of type 'statement' (1:28)
+2026-10-10 05:55:15.579 [info] [Debug - 5:55:15 AM] no definitions found for name "user" of type 'statement' (1:33)
+2026-10-10 05:55:15.579 [info] [Debug - 5:55:15 AM] no definitions found for name "accountid" of type 'statement' (1:38)
+2026-10-10 05:55:15.579 [info] [Debug - 5:55:15 AM] no definitions found for name "user" of type 'statement' (1:49)
+2026-10-10 05:55:15.579 [info] [Debug - 5:55:15 AM] no definitions found for name "phone" of type 'statement' (1:54)
+2026-10-10 05:55:15.583 [info] [Debug - 5:55:15 AM] no definitions found for name "user" of type 'statement' (1:61)
+2026-10-10 05:55:15.583 [info] [Debug - 5:55:15 AM] no definitions found for name "salary" of type 'statement' (1:66)
+2026-10-10 05:55:15.583 [info] [Debug - 5:55:15 AM] no definitions found for name "user" of type 'statement' (1:74)
+2026-10-10 05:55:15.583 [info] [Debug - 5:55:15 AM] no definitions found for name "currency" of type 'statement' (1:79)
+2026-10-10 05:55:15.867 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W5sZmlsZQ%3D%3D 
+2026-10-10 05:55:15.868 [info] [Debug - 5:55:15 AM] no definitions found for name "User" of type 'statement' (12:7)
+2026-10-10 05:55:17.508 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W2sZmlsZQ%3D%3D 
+2026-10-10 05:55:17.519 [info] [Debug - 5:55:17 AM] no definitions found for name "module pydantic_extra_types" of type 'module' (15:5)
+2026-10-10 05:55:17.519 [info] [Debug - 5:55:17 AM] no definitions found for name "module currency_code" of type 'module' (15:26)
+2026-10-10 05:55:17.519 [info] [Debug - 5:55:17 AM] no definitions found for name "module Currency" of type 'module' (15:47)
+2026-10-10 05:55:17.865 [info] semantic_tokens_full vscode-notebook-cell:/Week%202-1%20Introduction%20to%20Pydantic.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-10 06:57:56.903 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:57:56.904 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:57:56.908 [info] [Debug - 6:57:56 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-10 06:57:56.908 [info] [Debug - 6:57:56 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-10 06:57:56.912 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:58:24.160 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "204"
+
+2026-10-10 06:58:24.161 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "205"
+
+2026-10-10 06:58:32.761 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:58:32.763 [info] [Debug - 6:58:32 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-10 06:58:32.853 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:58:41.817 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-2%20Asyncio%20with%20Sleep%20Example.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:58:42.033 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-2%20Asyncio%20with%20Sleep%20Example.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:58:42.035 [info] [Debug - 6:58:42 AM] no definitions found for name "time" of type 'statement' (13:14)
+2026-10-10 06:58:42.038 [info] [Debug - 6:58:42 AM] no definitions found for name "strftime" of type 'statement' (13:19)
+2026-10-10 06:58:42.038 [info] [Debug - 6:58:42 AM] no definitions found for name "asyncio" of type 'statement' (18:10)
+2026-10-10 06:58:42.038 [info] [Debug - 6:58:42 AM] no definitions found for name "sleep" of type 'statement' (18:18)
+2026-10-10 06:58:42.038 [info] [Debug - 6:58:42 AM] no definitions found for name "time" of type 'statement' (21:14)
+2026-10-10 06:58:42.038 [info] [Debug - 6:58:42 AM] no definitions found for name "strftime" of type 'statement' (21:19)
+2026-10-10 06:58:43.301 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-2%20Asyncio%20with%20Sleep%20Example.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:58:43.303 [info] [Debug - 6:58:43 AM] no definitions found for name "time" of type 'statement' (7:14)
+2026-10-10 06:58:43.308 [info] [Debug - 6:58:43 AM] no definitions found for name "strftime" of type 'statement' (7:19)
+2026-10-10 06:58:43.308 [info] [Debug - 6:58:43 AM] no definitions found for name "time" of type 'statement' (10:17)
+2026-10-10 06:58:43.308 [info] [Debug - 6:58:43 AM] no definitions found for name "time" of type 'statement' (10:22)
+2026-10-10 06:58:43.308 [info] [Debug - 6:58:43 AM] no definitions found for name "asyncio" of type 'statement' (15:12)
+2026-10-10 06:58:43.308 [info] [Debug - 6:58:43 AM] no definitions found for name "create_task" of type 'statement' (15:20)
+2026-10-10 06:58:43.308 [info] [Debug - 6:58:43 AM] no definitions found for name "fetch_data" of type 'statement' (15:32)
+2026-10-10 06:58:43.308 [info] [Debug - 6:58:43 AM] no definitions found for name "delay" of type 'statement' (15:46)
+2026-10-10 06:58:43.308 [info] [Debug - 6:58:43 AM] no definitions found for name "asyncio" of type 'statement' (16:12)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "create_task" of type 'statement' (16:20)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "fetch_data" of type 'statement' (16:32)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "delay" of type 'statement' (16:46)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "asyncio" of type 'statement' (17:12)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "create_task" of type 'statement' (17:20)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "fetch_data" of type 'statement' (17:32)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "delay" of type 'statement' (17:46)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "asyncio" of type 'statement' (23:20)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "gather" of type 'statement' (23:28)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "time" of type 'statement' (26:15)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "time" of type 'statement' (26:20)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "time" of type 'statement' (29:16)
+2026-10-10 06:58:43.312 [info] [Debug - 6:58:43 AM] no definitions found for name "strftime" of type 'statement' (29:21)
+2026-10-10 06:58:47.068 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-2%20Asyncio%20with%20Sleep%20Example.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:58:47.069 [info] [Debug - 6:58:47 AM] no definitions found for name "main" of type 'statement' (1:6)
+2026-10-10 06:58:47.265 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-2%20Asyncio%20with%20Sleep%20Example.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:58:48.414 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-2%20Asyncio%20with%20Sleep%20Example.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:58:48.416 [info] [Debug - 6:58:48 AM] no definitions found for name "time" of type 'statement' (13:14)
+2026-10-10 06:58:48.417 [info] [Debug - 6:58:48 AM] no definitions found for name "strftime" of type 'statement' (13:19)
+2026-10-10 06:58:48.417 [info] [Debug - 6:58:48 AM] no definitions found for name "asyncio" of type 'statement' (18:10)
+2026-10-10 06:58:48.417 [info] [Debug - 6:58:48 AM] no definitions found for name "sleep" of type 'statement' (18:18)
+2026-10-10 06:58:48.417 [info] [Debug - 6:58:48 AM] no definitions found for name "time" of type 'statement' (21:14)
+2026-10-10 06:58:48.417 [info] [Debug - 6:58:48 AM] no definitions found for name "strftime" of type 'statement' (21:19)
+2026-10-10 06:58:49.757 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-2%20Asyncio%20with%20Sleep%20Example.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:01.210 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:01.213 [info] [Debug - 6:59:01 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 06:59:01.213 [info] [Debug - 6:59:01 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 06:59:01.213 [info] [Debug - 6:59:01 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 06:59:01.213 [info] [Debug - 6:59:01 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 06:59:01.213 [info] [Debug - 6:59:01 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 06:59:01.218 [info] [Debug - 6:59:01 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 06:59:03.559 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:03.560 [info] [Debug - 6:59:03 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-10 06:59:04.647 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:04.650 [info] [Debug - 6:59:04 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 06:59:04.653 [info] [Debug - 6:59:04 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 06:59:06.297 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 243 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=9:34, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (34) is not in a valid range (0-0) for line 55 ('\n').
+
+2026-10-10 06:59:06.298 [info] [Error - 6:59:06 AM] Request textDocument/hover failed.
+2026-10-10 06:59:06.301 [info]   Message: ValueError: `column` parameter (34) is not in a valid range (0-0) for line 55 ('\n').
+  Code: -32603 
+[object Object]
+2026-10-10 06:59:07.154 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 244 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=5:34, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (34) is not in a valid range (0-7) for line 51 ('    """\n').
+
+2026-10-10 06:59:07.154 [info] [Error - 6:59:07 AM] Request textDocument/hover failed.
+2026-10-10 06:59:07.157 [info]   Message: ValueError: `column` parameter (34) is not in a valid range (0-7) for line 51 ('    """\n').
+  Code: -32603 
+[object Object]
+2026-10-10 06:59:07.359 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:07.361 [info] [Debug - 6:59:07 AM] no definitions found for name "main" of type 'statement' (5:6)
+2026-10-10 06:59:07.995 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:07.998 [info] [Debug - 6:59:07 AM] no definitions found for name "time" of type 'statement' (13:14)
+2026-10-10 06:59:07.999 [info] [Debug - 6:59:07 AM] no definitions found for name "strftime" of type 'statement' (13:19)
+2026-10-10 06:59:07.999 [info] [Debug - 6:59:07 AM] no definitions found for name "time" of type 'statement' (15:17)
+2026-10-10 06:59:07.999 [info] [Debug - 6:59:07 AM] no definitions found for name "time" of type 'statement' (15:22)
+2026-10-10 06:59:08.003 [info] [Debug - 6:59:08 AM] no definitions found for name "client" of type 'statement' (20:21)
+2026-10-10 06:59:08.003 [info] [Debug - 6:59:08 AM] no definitions found for name "chat" of type 'statement' (20:28)
+2026-10-10 06:59:08.003 [info] [Debug - 6:59:08 AM] no definitions found for name "completions" of type 'statement' (20:33)
+2026-10-10 06:59:08.003 [info] [Debug - 6:59:08 AM] no definitions found for name "create" of type 'statement' (20:45)
+2026-10-10 06:59:08.003 [info] [Debug - 6:59:08 AM] no definitions found for name "model" of type 'statement' (21:8)
+2026-10-10 06:59:08.003 [info] [Debug - 6:59:08 AM] no definitions found for name "messages" of type 'statement' (22:8)
+2026-10-10 06:59:08.003 [info] [Debug - 6:59:08 AM] no definitions found for name "temperature" of type 'statement' (26:8)
+2026-10-10 06:59:08.003 [info] [Debug - 6:59:08 AM] no definitions found for name "time" of type 'statement' (30:15)
+2026-10-10 06:59:08.007 [info] [Debug - 6:59:08 AM] no definitions found for name "time" of type 'statement' (30:20)
+2026-10-10 06:59:08.007 [info] [Debug - 6:59:08 AM] no definitions found for name "choices" of type 'statement' (31:23)
+2026-10-10 06:59:08.007 [info] [Debug - 6:59:08 AM] no definitions found for name "message" of type 'statement' (31:34)
+2026-10-10 06:59:08.007 [info] [Debug - 6:59:08 AM] no definitions found for name "content" of type 'statement' (31:42)
+2026-10-10 06:59:08.007 [info] [Debug - 6:59:08 AM] no definitions found for name "strip" of type 'statement' (31:50)
+2026-10-10 06:59:08.007 [info] [Debug - 6:59:08 AM] no definitions found for name "time" of type 'statement' (33:14)
+2026-10-10 06:59:08.007 [info] [Debug - 6:59:08 AM] no definitions found for name "strftime" of type 'statement' (33:19)
+2026-10-10 06:59:09.009 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:09.010 [info] [Debug - 6:59:09 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-10 06:59:09.394 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:10.469 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:10.472 [info] [Debug - 6:59:10 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 06:59:10.473 [info] [Debug - 6:59:10 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 06:59:10.473 [info] [Debug - 6:59:10 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 06:59:10.473 [info] [Debug - 6:59:10 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 06:59:10.473 [info] [Debug - 6:59:10 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 06:59:10.473 [info] [Debug - 6:59:10 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 06:59:10.473 [info] [Debug - 6:59:10 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 06:59:10.473 [info] [Debug - 6:59:10 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 06:59:10.477 [info] [Debug - 6:59:10 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 06:59:10.477 [info] [Debug - 6:59:10 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 06:59:10.477 [info] [Debug - 6:59:10 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 06:59:10.477 [info] [Debug - 6:59:10 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 06:59:10.477 [info] [Debug - 6:59:10 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 06:59:10.477 [info] [Debug - 6:59:10 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 06:59:10.477 [info] [Debug - 6:59:10 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 06:59:11.912 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:11.914 [info] [Debug - 6:59:11 AM] no definitions found for name "main" of type 'statement' (5:6)
+2026-10-10 06:59:15.460 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 261 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=34:39, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (39) is not in a valid range (0-24) for line 80 ('    for item in results:\n').
+
+2026-10-10 06:59:15.460 [info] [Error - 6:59:15 AM] Request textDocument/hover failed.
+2026-10-10 06:59:15.464 [info]   Message: ValueError: `column` parameter (39) is not in a valid range (0-24) for line 80 ('    for item in results:\n').
+  Code: -32603 
+[object Object]
+2026-10-10 06:59:20.064 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:20.067 [info] [Debug - 6:59:20 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 06:59:20.069 [info] [Debug - 6:59:20 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 06:59:20.073 [info] [Debug - 6:59:20 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 06:59:20.073 [info] [Debug - 6:59:20 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 06:59:20.073 [info] [Debug - 6:59:20 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 06:59:54.545 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:54.547 [info] [Debug - 6:59:54 AM] no definitions found for name "time" of type 'statement' (13:14)
+2026-10-10 06:59:54.550 [info] [Debug - 6:59:54 AM] no definitions found for name "strftime" of type 'statement' (13:19)
+2026-10-10 06:59:54.552 [info] [Debug - 6:59:54 AM] no definitions found for name "time" of type 'statement' (15:17)
+2026-10-10 06:59:54.553 [info] [Debug - 6:59:54 AM] no definitions found for name "time" of type 'statement' (15:22)
+2026-10-10 06:59:54.553 [info] [Debug - 6:59:54 AM] no definitions found for name "client" of type 'statement' (20:21)
+2026-10-10 06:59:54.553 [info] [Debug - 6:59:54 AM] no definitions found for name "chat" of type 'statement' (20:28)
+2026-10-10 06:59:54.553 [info] [Debug - 6:59:54 AM] no definitions found for name "completions" of type 'statement' (20:33)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "create" of type 'statement' (20:45)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "model" of type 'statement' (21:8)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "messages" of type 'statement' (22:8)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "temperature" of type 'statement' (26:8)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "time" of type 'statement' (30:15)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "time" of type 'statement' (30:20)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "choices" of type 'statement' (31:23)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "message" of type 'statement' (31:34)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "content" of type 'statement' (31:42)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "strip" of type 'statement' (31:50)
+2026-10-10 06:59:54.556 [info] [Debug - 6:59:54 AM] no definitions found for name "time" of type 'statement' (33:14)
+2026-10-10 06:59:54.557 [info] [Debug - 6:59:54 AM] no definitions found for name "strftime" of type 'statement' (33:19)
+2026-10-10 06:59:56.783 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 06:59:56.785 [info] [Debug - 6:59:56 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-10 06:59:57.146 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:00:18.097 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:00:36.172 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:00:36.174 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "282"
+
+2026-10-10 07:00:36.175 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 07:00:36.175 [info] [Debug - 7:00:36 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 07:00:36.175 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 07:00:36.175 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 07:00:36.190 [info] [Debug - 7:00:36 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 07:00:36.190 [info] [Debug - 7:00:36 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 07:00:36.190 [info] [Debug - 7:00:36 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 07:00:36.190 [info] [Debug - 7:00:36 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 07:00:36.190 [info] [Debug - 7:00:36 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 07:00:36.190 [info] [Debug - 7:00:36 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 07:00:36.190 [info] [Debug - 7:00:36 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 07:00:36.197 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 07:00:36.197 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 07:00:36.197 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 07:00:36.197 [info] [Debug - 7:00:36 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 07:00:36.279 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-34:84
+2026-10-10 07:00:36.281 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 07:00:36.286 [info] [Debug - 7:00:36 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 07:00:36.286 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 07:00:36.286 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 07:00:36.292 [info] [Debug - 7:00:36 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 07:00:41.488 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:00:41.488 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "286"
+
+2026-10-10 07:00:41.496 [info] [Debug - 7:00:41 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-10 07:00:41.496 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:00:41.529 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-0:22
+2026-10-10 07:00:41.531 [info] [Debug - 7:00:41 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-10 07:01:55.283 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:01:55.285 [info] [Debug - 7:01:55 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 07:01:55.285 [info] [Debug - 7:01:55 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 07:01:55.286 [info] [Debug - 7:01:55 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 07:01:55.286 [info] [Debug - 7:01:55 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 07:01:55.286 [info] [Debug - 7:01:55 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 07:01:55.286 [info] [Debug - 7:01:55 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 07:01:55.286 [info] [Debug - 7:01:55 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 07:01:55.286 [info] [Debug - 7:01:55 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 07:01:55.287 [info] [Debug - 7:01:55 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 07:01:55.293 [info] [Debug - 7:01:55 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 07:01:55.293 [info] [Debug - 7:01:55 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 07:01:55.293 [info] [Debug - 7:01:55 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 07:01:55.293 [info] [Debug - 7:01:55 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 07:01:55.293 [info] [Debug - 7:01:55 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 07:01:55.293 [info] [Debug - 7:01:55 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 07:01:56.641 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 308 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=2:60, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (60) is not in a valid range (0-7) for line 48 ('    """\n').
+
+2026-10-10 07:01:56.641 [info] [Error - 7:01:56 AM] Request textDocument/hover failed.
+2026-10-10 07:01:56.647 [info]   Message: ValueError: `column` parameter (60) is not in a valid range (0-7) for line 48 ('    """\n').
+  Code: -32603 
+[object Object]
+2026-10-10 07:01:59.148 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:01:59.149 [info] [Debug - 7:01:59 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-10 07:02:02.350 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:02:02.353 [info] [Debug - 7:02:02 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 07:02:02.357 [info] [Debug - 7:02:02 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 07:02:02.358 [info] [Debug - 7:02:02 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 07:02:02.364 [info] [Debug - 7:02:02 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 07:02:02.365 [info] [Debug - 7:02:02 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 07:08:30.437 [info] semantic_tokens_full file:///voc/work/AI-RAG_W2_logging_config.py 
+2026-10-10 07:08:30.897 [info] semantic_tokens_range file:///voc/work/AI-RAG_W2_logging_config.py 0:0-44:0
+2026-10-10 07:08:31.083 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "319"
+
+2026-10-10 07:09:01.963 [info] semantic_tokens_full file:///voc/work/AI-RAG_W2_logging_config.py 
+2026-10-10 07:09:06.178 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:09:06.180 [info] [Debug - 7:09:06 AM] no definitions found for name "main" of type 'statement' (5:6)
+2026-10-10 07:09:08.682 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:13:59.222 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:14:04.632 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:14:04.635 [info] [Debug - 7:14:04 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 07:14:04.640 [info] [Debug - 7:14:04 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 07:14:04.647 [info] [Debug - 7:14:04 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 07:15:19.196 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 348 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=25:36, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (36) is not in a valid range (0-0) for line 71 ('\n').
+
+2026-10-10 07:15:19.197 [info] [Error - 7:15:19 AM] Request textDocument/hover failed.
+2026-10-10 07:15:19.197 [info]   Message: ValueError: `column` parameter (36) is not in a valid range (0-0) for line 71 ('\n').
+  Code: -32603 
+[object Object]
+2026-10-10 07:15:21.548 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:15:23.064 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-10 07:15:23.067 [info] [Debug - 7:15:23 AM] no definitions found for name "time" of type 'statement' (6:14)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "strftime" of type 'statement' (6:19)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "time" of type 'statement' (8:18)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "time" of type 'statement' (8:23)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "asyncio" of type 'statement' (16:8)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "create_task" of type 'statement' (16:16)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "ask_llm" of type 'statement' (16:28)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "prompt_id" of type 'statement' (16:36)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "topic" of type 'statement' (16:53)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "asyncio" of type 'statement' (24:20)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "gather" of type 'statement' (24:28)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "time" of type 'statement' (27:21)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "time" of type 'statement' (27:26)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "time" of type 'statement' (31:14)
+2026-10-10 07:15:23.071 [info] [Debug - 7:15:23 AM] no definitions found for name "strftime" of type 'statement' (31:19)
+2026-10-10 07:53:15.473 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 354 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-3.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-3%20Introduction%20to%20Asyncio.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=12:15, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (15) is not in a valid range (0-0) for line 58 ('\n').
+
+2026-10-10 07:53:15.474 [info] [Error - 7:53:15 AM] Request textDocument/hover failed.
+2026-10-10 07:53:15.475 [info]   Message: ValueError: `column` parameter (15) is not in a valid range (0-0) for line 58 ('\n').
+  Code: -32603 
+[object Object]

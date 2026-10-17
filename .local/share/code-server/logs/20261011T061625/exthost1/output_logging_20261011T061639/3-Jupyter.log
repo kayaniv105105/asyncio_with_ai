@@ -1,0 +1,28 @@
+code-server (1.103.2, vocproxy-1-22.us-west-2.vocareum.com, server-distro)
+Jupyter Extension Version: 2025.7.0.
+Python Extension Version: 2025.12.0.
+Python Environment Extension not installed.
+Pylance Extension not installed.
+Platform: linux (x64).
+Home = /voc/work
+Temp Storage folder ~/.local/share/code-server/User/globalStorage/ms-toolsai.jupyter/version-2025.7.0
+Workspace folder /voc/work
+06:16:52.555 [info] Telemetry level is off
+06:16:52.555 [info] Experiments are disabled, only manually opted experiments are active.
+06:17:01.829 [info] Starting Kernel (Python Path: /usr/bin/python, Unknown, 3.10.14) for '~/W2_package/Demo/Week 2-4 End to End PipelineF.ipynb' (disableUI=false)
+06:17:02.382 [warn] Failed to get activated env vars for /usr/bin/python in 553ms
+06:17:02.386 [info] Process Execution: /usr/bin/python -c "import site;print("USER_BASE_VALUE");print(site.USER_BASE);print("USER_BASE_VALUE");"
+06:17:02.387 [warn] Failed to get activated env vars for /usr/bin/python in 546ms
+06:17:02.414 [info] Process Execution: /usr/bin/python -m pip list
+06:17:02.416 [info] Process Execution: /usr/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+06:17:02.418 [info] Process Execution: /usr/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v3a0e108d6d3fbab7969b51df14fb4d7a9873da37a.json
+    > cwd: ~/W2_package/Demo
+06:17:03.252 [info] Kernel successfully started
+06:17:03.259 [info] Process Execution: /usr/bin/python /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/pythonFiles/printJupyterDataDir.py
+06:17:04.464 [error] Widget Error: Failed to access CDN https://unpkg.com/ after 0 attempt(s), TypeError: Failed to fetch
+06:29:09.156 [info] Restart requested ~/W2_package/Demo/Week 2-4 End to End PipelineF.ipynb
+06:29:09.682 [warn] Failed to get activated env vars for /usr/bin/python in 516ms
+06:29:09.686 [info] Process Execution: /usr/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+06:29:09.688 [info] Process Execution: /usr/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v374f10e9cb73042caf498c199514daccd059759a9.json
+    > cwd: ~/W2_package/Demo
+06:29:10.419 [info] Restarted e3c5cccd-0d41-4893-8228-a613e3b473ba

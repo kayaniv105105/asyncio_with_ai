@@ -1,0 +1,1238 @@
+2026-10-11 06:16:55.768 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:16:55.776 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:16:56.590 [info] [Debug - 6:16:56 AM] no definitions found for name "module aiosqlite" of type 'module' (12:7)
+2026-10-11 06:16:56.591 [info] [Debug - 6:16:56 AM] no definitions found for name "module aiosqlite" of type 'module' (12:7)
+2026-10-11 06:16:56.659 [info] [Debug - 6:16:56 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (14:19)
+2026-10-11 06:16:56.948 [info] [Debug - 6:16:56 AM] no definitions found for name "module BaseModel" of type 'module' (16:21)
+2026-10-11 06:16:57.113 [info] [Debug - 6:16:57 AM] no definitions found for name "module Field" of type 'module' (16:32)
+2026-10-11 06:16:58.357 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-21:60
+2026-10-11 06:16:58.365 [info] [Debug - 6:16:58 AM] no definitions found for name "module aiosqlite" of type 'module' (12:7)
+2026-10-11 06:16:58.367 [info] [Debug - 6:16:58 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (14:19)
+2026-10-11 06:16:58.369 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-1:0
+2026-10-11 06:16:58.378 [info] [Debug - 6:16:58 AM] no definitions found for name "module Field" of type 'module' (16:32)
+2026-10-11 06:17:02.751 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:17:02.762 [info] [Debug - 6:17:02 AM] no definitions found for name "pip" of type 'statement' (1:1)
+2026-10-11 06:17:02.762 [info] [Debug - 6:17:02 AM] no definitions found for name "install" of type 'statement' (1:5)
+2026-10-11 06:17:02.762 [info] [Debug - 6:17:02 AM] no definitions found for name "aiosqlite" of type 'statement' (1:13)
+2026-10-11 06:17:02.762 [info] [Debug - 6:17:02 AM] no definitions found for name "matplotlib" of type 'statement' (1:23)
+2026-10-11 06:17:02.762 [info] [Debug - 6:17:02 AM] no definitions found for name "seaborn" of type 'statement' (1:34)
+2026-10-11 06:17:02.763 [info] [Debug - 6:17:02 AM] no definitions found for name "q" of type 'statement' (1:44)
+2026-10-11 06:18:18.436 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:18:18.439 [info] [Debug - 6:18:18 AM] no definitions found for name "pip" of type 'statement' (1:1)
+2026-10-11 06:18:18.439 [info] [Debug - 6:18:18 AM] no definitions found for name "install" of type 'statement' (1:5)
+2026-10-11 06:18:18.439 [info] [Debug - 6:18:18 AM] no definitions found for name "aiosqlite" of type 'statement' (1:13)
+2026-10-11 06:18:18.439 [info] [Debug - 6:18:18 AM] no definitions found for name "matplotlib" of type 'statement' (1:23)
+2026-10-11 06:18:18.439 [info] [Debug - 6:18:18 AM] no definitions found for name "seaborn" of type 'statement' (1:34)
+2026-10-11 06:18:18.439 [info] [Debug - 6:18:18 AM] no definitions found for name "q" of type 'statement' (1:44)
+2026-10-11 06:18:18.439 [info] [Debug - 6:18:18 AM] no definitions found for name "pip" of type 'statement' (2:1)
+2026-10-11 06:18:18.439 [info] [Debug - 6:18:18 AM] no definitions found for name "install" of type 'statement' (2:5)
+2026-10-11 06:18:18.439 [info] [Debug - 6:18:18 AM] no definitions found for name "q" of type 'statement' (2:45)
+2026-10-11 06:18:21.973 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:18:21.974 [info] [Debug - 6:18:21 AM] no definitions found for name "pip" of type 'statement' (2:1)
+2026-10-11 06:18:21.975 [info] [Debug - 6:18:21 AM] no definitions found for name "install" of type 'statement' (2:5)
+2026-10-11 06:18:21.975 [info] [Debug - 6:18:21 AM] no definitions found for name "q" of type 'statement' (2:45)
+2026-10-11 06:18:25.034 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 35 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=0:36, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (36) is not in a valid range (0-0) for line 3 ('\n').
+
+2026-10-11 06:18:25.036 [info] [Error - 6:18:25 AM] Request textDocument/hover failed.
+2026-10-11 06:18:25.036 [info]   Message: ValueError: `column` parameter (36) is not in a valid range (0-0) for line 3 ('\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:19:14.501 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 45 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=7:44, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (44) is not in a valid range (0-0) for line 10 ('\n').
+
+2026-10-11 06:19:14.503 [info] [Error - 6:19:14 AM] Request textDocument/hover failed.
+2026-10-11 06:19:14.503 [info]   Message: ValueError: `column` parameter (44) is not in a valid range (0-0) for line 10 ('\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:19:37.145 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:19:37.576 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:19:37.579 [info] [Debug - 6:19:37 AM] no definitions found for name "logging" of type 'statement' (3:27)
+2026-10-11 06:19:37.579 [info] [Debug - 6:19:37 AM] no definitions found for name "Handler" of type 'statement' (3:35)
+2026-10-11 06:19:37.580 [info] [Debug - 6:19:37 AM] no definitions found for name "__init__" of type 'statement' (8:16)
+2026-10-11 06:19:37.583 [info] [Debug - 6:19:37 AM] no definitions found for name "jsonlogger" of type 'statement' (13:25)
+2026-10-11 06:19:37.583 [info] [Debug - 6:19:37 AM] no definitions found for name "JsonFormatter" of type 'statement' (13:36)
+2026-10-11 06:19:37.583 [info] [Debug - 6:19:37 AM] no definitions found for name "format" of type 'statement' (22:43)
+2026-10-11 06:19:37.603 [info] [Debug - 6:19:37 AM] no definitions found for name "json" of type 'statement' (25:32)
+2026-10-11 06:19:37.603 [info] [Debug - 6:19:37 AM] no definitions found for name "loads" of type 'statement' (25:37)
+2026-10-11 06:19:37.604 [info] [Debug - 6:19:37 AM] no definitions found for name "handleError" of type 'statement' (28:17)
+2026-10-11 06:19:37.606 [info] [Debug - 6:19:37 AM] multiple definitions found for name "encoding" of type 'statement' (33:38):
+ <Name name='encoding', description='param encoding: Optional[str]=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: Optional[str]=...'>
+2026-10-11 06:19:37.606 [info] [Debug - 6:19:37 AM] no definitions found for name "json" of type 'statement' (35:12)
+2026-10-11 06:19:37.607 [info] [Debug - 6:19:37 AM] no definitions found for name "dump" of type 'statement' (35:17)
+2026-10-11 06:19:37.607 [info] [Debug - 6:19:37 AM] no definitions found for name "indent" of type 'statement' (35:39)
+2026-10-11 06:19:38.042 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 56 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=26:29, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (29) is not in a valid range (0-25) for line 51 ('        except Exception:\n').
+
+2026-10-11 06:19:38.042 [info] [Error - 6:19:38 AM] Request textDocument/hover failed.
+2026-10-11 06:19:38.042 [info]   Message: ValueError: `column` parameter (29) is not in a valid range (0-25) for line 51 ('        except Exception:\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:19:38.410 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 57 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=26:28, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (28) is not in a valid range (0-25) for line 51 ('        except Exception:\n').
+
+2026-10-11 06:19:38.411 [info] [Error - 6:19:38 AM] Request textDocument/hover failed.
+2026-10-11 06:19:38.411 [info]   Message: ValueError: `column` parameter (28) is not in a valid range (0-25) for line 51 ('        except Exception:\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:19:39.305 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:19:43.458 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 60 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=8:28, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (28) is not in a valid range (0-26) for line 33 ('        super().__init__()\n').
+
+2026-10-11 06:19:43.458 [info] [Error - 6:19:43 AM] Request textDocument/hover failed.
+2026-10-11 06:19:43.458 [info]   Message: ValueError: `column` parameter (28) is not in a valid range (0-26) for line 33 ('        super().__init__()\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:19:47.678 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:19:47.680 [info] [Debug - 6:19:47 AM] no definitions found for name "logging" of type 'statement' (3:9)
+2026-10-11 06:19:47.680 [info] [Debug - 6:19:47 AM] no definitions found for name "getLogger" of type 'statement' (3:17)
+2026-10-11 06:19:47.681 [info] [Debug - 6:19:47 AM] no definitions found for name "setLevel" of type 'statement' (8:7)
+2026-10-11 06:19:47.681 [info] [Debug - 6:19:47 AM] no definitions found for name "logging" of type 'statement' (8:16)
+2026-10-11 06:19:47.681 [info] [Debug - 6:19:47 AM] no definitions found for name "INFO" of type 'statement' (8:24)
+2026-10-11 06:19:47.681 [info] [Debug - 6:19:47 AM] no definitions found for name "JSONArrayListHandler" of type 'statement' (12:21)
+2026-10-11 06:19:47.681 [info] [Debug - 6:19:47 AM] no definitions found for name "addHandler" of type 'statement' (17:7)
+2026-10-11 06:19:49.111 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:19:49.165 [info] [Debug - 6:19:49 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (17:19)
+2026-10-11 06:19:49.174 [info] [Debug - 6:19:49 AM] no definitions found for name "module Field" of type 'module' (19:32)
+2026-10-11 06:19:49.719 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-21:60
+2026-10-11 06:19:49.729 [info] [Debug - 6:19:49 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (14:19)
+2026-10-11 06:19:49.738 [info] [Debug - 6:19:49 AM] no definitions found for name "module Field" of type 'module' (16:32)
+2026-10-11 06:19:52.787 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:19:52.788 [info] [Debug - 6:19:52 AM] no definitions found for name "logging" of type 'statement' (3:9)
+2026-10-11 06:19:52.789 [info] [Debug - 6:19:52 AM] no definitions found for name "getLogger" of type 'statement' (3:17)
+2026-10-11 06:19:52.789 [info] [Debug - 6:19:52 AM] no definitions found for name "setLevel" of type 'statement' (8:7)
+2026-10-11 06:19:52.789 [info] [Debug - 6:19:52 AM] no definitions found for name "logging" of type 'statement' (8:16)
+2026-10-11 06:19:52.790 [info] [Debug - 6:19:52 AM] no definitions found for name "INFO" of type 'statement' (8:24)
+2026-10-11 06:19:52.791 [info] [Debug - 6:19:52 AM] no definitions found for name "JSONArrayListHandler" of type 'statement' (12:21)
+2026-10-11 06:19:52.791 [info] [Debug - 6:19:52 AM] no definitions found for name "addHandler" of type 'statement' (17:7)
+2026-10-11 06:19:54.637 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:19:54.657 [info] [Debug - 6:19:54 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (14:19)
+2026-10-11 06:19:54.666 [info] [Debug - 6:19:54 AM] no definitions found for name "module Field" of type 'module' (16:32)
+2026-10-11 06:19:55.113 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-21:60
+2026-10-11 06:19:55.124 [info] [Debug - 6:19:55 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (14:19)
+2026-10-11 06:19:55.132 [info] [Debug - 6:19:55 AM] no definitions found for name "module Field" of type 'module' (16:32)
+2026-10-11 06:19:58.900 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 73 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=11:36, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (36) is not in a valid range (0-8) for line 36 ('        \n').
+
+2026-10-11 06:19:58.901 [info] [Error - 6:19:58 AM] Request textDocument/hover failed.
+2026-10-11 06:19:58.901 [info]   Message: ValueError: `column` parameter (36) is not in a valid range (0-8) for line 36 ('        \n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:19:59.994 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:19:59.995 [info] [Debug - 6:19:59 AM] no definitions found for name "logging" of type 'statement' (3:9)
+2026-10-11 06:19:59.995 [info] [Debug - 6:19:59 AM] no definitions found for name "getLogger" of type 'statement' (3:17)
+2026-10-11 06:19:59.996 [info] [Debug - 6:19:59 AM] no definitions found for name "setLevel" of type 'statement' (8:7)
+2026-10-11 06:19:59.996 [info] [Debug - 6:19:59 AM] no definitions found for name "logging" of type 'statement' (8:16)
+2026-10-11 06:19:59.996 [info] [Debug - 6:19:59 AM] no definitions found for name "INFO" of type 'statement' (8:24)
+2026-10-11 06:19:59.996 [info] [Debug - 6:19:59 AM] no definitions found for name "JSONArrayListHandler" of type 'statement' (12:21)
+2026-10-11 06:19:59.996 [info] [Debug - 6:19:59 AM] no definitions found for name "addHandler" of type 'statement' (17:7)
+2026-10-11 06:20:00.894 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:00.895 [info] [Debug - 6:20:00 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-11 06:20:01.016 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:01.019 [info] [Debug - 6:20:01 AM] no definitions found for name "BaseModel" of type 'statement' (3:20)
+2026-10-11 06:20:01.019 [info] [Debug - 6:20:01 AM] no definitions found for name "date" of type 'statement' (7:22)
+2026-10-11 06:20:01.019 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (7:29)
+2026-10-11 06:20:01.019 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (8:8)
+2026-10-11 06:20:01.020 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (12:20)
+2026-10-11 06:20:01.020 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (13:8)
+2026-10-11 06:20:01.021 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (17:20)
+2026-10-11 06:20:01.021 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (18:8)
+2026-10-11 06:20:01.022 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (22:28)
+2026-10-11 06:20:01.022 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (23:8)
+2026-10-11 06:20:01.022 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (27:21)
+2026-10-11 06:20:01.022 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (28:8)
+2026-10-11 06:20:01.022 [info] [Debug - 6:20:01 AM] no definitions found for name "field_validator" of type 'statement' (32:5)
+2026-10-11 06:20:01.022 [info] [Debug - 6:20:01 AM] no definitions found for name "mode" of type 'statement' (32:41)
+2026-10-11 06:20:01.519 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-42:20
+2026-10-11 06:20:01.522 [info] [Debug - 6:20:01 AM] no definitions found for name "BaseModel" of type 'statement' (3:20)
+2026-10-11 06:20:01.523 [info] [Debug - 6:20:01 AM] no definitions found for name "date" of type 'statement' (7:22)
+2026-10-11 06:20:01.523 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (7:29)
+2026-10-11 06:20:01.523 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (8:8)
+2026-10-11 06:20:01.523 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (12:20)
+2026-10-11 06:20:01.524 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (13:8)
+2026-10-11 06:20:01.524 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (17:20)
+2026-10-11 06:20:01.524 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (18:8)
+2026-10-11 06:20:01.525 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (22:28)
+2026-10-11 06:20:01.525 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (23:8)
+2026-10-11 06:20:01.526 [info] [Debug - 6:20:01 AM] no definitions found for name "Field" of type 'statement' (27:21)
+2026-10-11 06:20:01.526 [info] [Debug - 6:20:01 AM] no definitions found for name "description" of type 'statement' (28:8)
+2026-10-11 06:20:01.526 [info] [Debug - 6:20:01 AM] no definitions found for name "field_validator" of type 'statement' (32:5)
+2026-10-11 06:20:01.527 [info] [Debug - 6:20:01 AM] no definitions found for name "mode" of type 'statement' (32:41)
+2026-10-11 06:20:01.805 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 81 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=13:29, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (29) is not in a valid range (0-0) for line 73 ('\n').
+
+2026-10-11 06:20:01.805 [info] [Error - 6:20:01 AM] Request textDocument/hover failed.
+2026-10-11 06:20:01.805 [info]   Message: ValueError: `column` parameter (29) is not in a valid range (0-0) for line 73 ('\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:20:02.925 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "80": AttributeError: 'NoneType' object has no attribute 'type'
+NoneType: None
+
+2026-10-11 06:20:02.925 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "78": AttributeError: 'NoneType' object has no attribute 'type'
+NoneType: None
+
+2026-10-11 06:20:02.926 [info] [Error - 6:20:02 AM] Request textDocument/semanticTokens/range failed.
+2026-10-11 06:20:02.926 [info]   Message: AttributeError: 'NoneType' object has no attribute 'type'
+  Code: -32603 
+[object Object]
+2026-10-11 06:20:02.926 [info] [Error - 6:20:02 AM] Request textDocument/semanticTokens/full failed.
+2026-10-11 06:20:02.926 [info]   Message: AttributeError: 'NoneType' object has no attribute 'type'
+  Code: -32603 
+[object Object]
+2026-10-11 06:20:07.451 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-42:20
+2026-10-11 06:20:07.454 [info] [Debug - 6:20:07 AM] no definitions found for name "BaseModel" of type 'statement' (3:20)
+2026-10-11 06:20:07.454 [info] [Debug - 6:20:07 AM] no definitions found for name "date" of type 'statement' (7:22)
+2026-10-11 06:20:07.454 [info] [Debug - 6:20:07 AM] no definitions found for name "Field" of type 'statement' (7:29)
+2026-10-11 06:20:07.454 [info] [Debug - 6:20:07 AM] no definitions found for name "description" of type 'statement' (8:8)
+2026-10-11 06:20:07.455 [info] [Debug - 6:20:07 AM] no definitions found for name "Field" of type 'statement' (12:20)
+2026-10-11 06:20:07.455 [info] [Debug - 6:20:07 AM] no definitions found for name "description" of type 'statement' (13:8)
+2026-10-11 06:20:07.455 [info] [Debug - 6:20:07 AM] no definitions found for name "Field" of type 'statement' (17:20)
+2026-10-11 06:20:07.455 [info] [Debug - 6:20:07 AM] no definitions found for name "description" of type 'statement' (18:8)
+2026-10-11 06:20:07.456 [info] [Debug - 6:20:07 AM] no definitions found for name "Field" of type 'statement' (22:28)
+2026-10-11 06:20:07.456 [info] [Debug - 6:20:07 AM] no definitions found for name "description" of type 'statement' (23:8)
+2026-10-11 06:20:07.456 [info] [Debug - 6:20:07 AM] no definitions found for name "Field" of type 'statement' (27:21)
+2026-10-11 06:20:07.456 [info] [Debug - 6:20:07 AM] no definitions found for name "description" of type 'statement' (28:8)
+2026-10-11 06:20:07.457 [info] [Debug - 6:20:07 AM] no definitions found for name "field_validator" of type 'statement' (32:5)
+2026-10-11 06:20:07.457 [info] [Debug - 6:20:07 AM] no definitions found for name "mode" of type 'statement' (32:41)
+2026-10-11 06:20:08.313 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:08.715 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-42:20
+2026-10-11 06:20:08.718 [info] [Debug - 6:20:08 AM] no definitions found for name "BaseModel" of type 'statement' (3:20)
+2026-10-11 06:20:08.718 [info] [Debug - 6:20:08 AM] no definitions found for name "date" of type 'statement' (7:22)
+2026-10-11 06:20:08.718 [info] [Debug - 6:20:08 AM] no definitions found for name "Field" of type 'statement' (7:29)
+2026-10-11 06:20:08.719 [info] [Debug - 6:20:08 AM] no definitions found for name "description" of type 'statement' (8:8)
+2026-10-11 06:20:08.720 [info] [Debug - 6:20:08 AM] no definitions found for name "Field" of type 'statement' (12:20)
+2026-10-11 06:20:08.720 [info] [Debug - 6:20:08 AM] no definitions found for name "description" of type 'statement' (13:8)
+2026-10-11 06:20:08.720 [info] [Debug - 6:20:08 AM] no definitions found for name "Field" of type 'statement' (17:20)
+2026-10-11 06:20:08.721 [info] [Debug - 6:20:08 AM] no definitions found for name "description" of type 'statement' (18:8)
+2026-10-11 06:20:08.721 [info] [Debug - 6:20:08 AM] no definitions found for name "Field" of type 'statement' (22:28)
+2026-10-11 06:20:08.721 [info] [Debug - 6:20:08 AM] no definitions found for name "description" of type 'statement' (23:8)
+2026-10-11 06:20:08.722 [info] [Debug - 6:20:08 AM] no definitions found for name "Field" of type 'statement' (27:21)
+2026-10-11 06:20:08.722 [info] [Debug - 6:20:08 AM] no definitions found for name "description" of type 'statement' (28:8)
+2026-10-11 06:20:08.722 [info] [Debug - 6:20:08 AM] no definitions found for name "field_validator" of type 'statement' (32:5)
+2026-10-11 06:20:08.722 [info] [Debug - 6:20:08 AM] no definitions found for name "mode" of type 'statement' (32:41)
+2026-10-11 06:20:09.008 [info] [Debug - 6:20:09 AM] no definitions found for name "lower" of type 'statement' (39:45)
+2026-10-11 06:20:09.008 [info] [Debug - 6:20:09 AM] no definitions found for name "value" of type 'statement' (39:73)
+2026-10-11 06:20:09.008 [info] [Debug - 6:20:09 AM] no definitions found for name "strip" of type 'statement' (39:79)
+2026-10-11 06:20:09.008 [info] [Debug - 6:20:09 AM] no definitions found for name "date" of type 'statement' (40:19)
+2026-10-11 06:20:09.008 [info] [Debug - 6:20:09 AM] no definitions found for name "today" of type 'statement' (40:24)
+2026-10-11 06:20:09.008 [info] [Debug - 6:20:09 AM] no definitions found for name "value" of type 'statement' (43:15)
+2026-10-11 06:20:09.846 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "88": AttributeError: 'NoneType' object has no attribute 'type'
+NoneType: None
+
+2026-10-11 06:20:09.846 [info] [Error - 6:20:09 AM] Request textDocument/semanticTokens/range failed.
+2026-10-11 06:20:09.846 [info]   Message: AttributeError: 'NoneType' object has no attribute 'type'
+  Code: -32603 
+[object Object]
+2026-10-11 06:20:11.013 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:11.015 [info] [Debug - 6:20:11 AM] no definitions found for name "sqlite3" of type 'statement' (9:9)
+2026-10-11 06:20:11.015 [info] [Debug - 6:20:11 AM] no definitions found for name "connect" of type 'statement' (9:17)
+2026-10-11 06:20:11.016 [info] [Debug - 6:20:11 AM] no definitions found for name "execute" of type 'statement' (12:13)
+2026-10-11 06:20:11.016 [info] [Debug - 6:20:11 AM] no definitions found for name "commit" of type 'statement' (25:13)
+2026-10-11 06:20:11.016 [info] [Debug - 6:20:11 AM] no definitions found for name "logger" of type 'statement' (28:4)
+2026-10-11 06:20:11.016 [info] [Debug - 6:20:11 AM] no definitions found for name "info" of type 'statement' (28:11)
+2026-10-11 06:20:13.269 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X12sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:13.273 [info] [Debug - 6:20:13 AM] no definitions found for name "logger" of type 'statement' (7:8)
+2026-10-11 06:20:13.273 [info] [Debug - 6:20:13 AM] no definitions found for name "info" of type 'statement' (7:15)
+2026-10-11 06:20:13.273 [info] [Debug - 6:20:13 AM] no definitions found for name "extra" of type 'statement' (7:53)
+2026-10-11 06:20:13.274 [info] [Debug - 6:20:13 AM] no definitions found for name "date" of type 'statement' (10:27)
+2026-10-11 06:20:13.274 [info] [Debug - 6:20:13 AM] no definitions found for name "today" of type 'statement' (10:32)
+2026-10-11 06:20:13.274 [info] [Debug - 6:20:13 AM] no definitions found for name "strftime" of type 'statement' (10:40)
+2026-10-11 06:20:13.274 [info] [Debug - 6:20:13 AM] no definitions found for name "client" of type 'statement' (32:27)
+2026-10-11 06:20:13.275 [info] [Debug - 6:20:13 AM] no definitions found for name "chat" of type 'statement' (32:34)
+2026-10-11 06:20:13.275 [info] [Debug - 6:20:13 AM] no definitions found for name "completions" of type 'statement' (32:39)
+2026-10-11 06:20:13.275 [info] [Debug - 6:20:13 AM] no definitions found for name "create" of type 'statement' (32:51)
+2026-10-11 06:20:13.275 [info] [Debug - 6:20:13 AM] no definitions found for name "model" of type 'statement' (33:12)
+2026-10-11 06:20:13.275 [info] [Debug - 6:20:13 AM] no definitions found for name "messages" of type 'statement' (34:12)
+2026-10-11 06:20:13.275 [info] [Debug - 6:20:13 AM] no definitions found for name "response_format" of type 'statement' (41:12)
+2026-10-11 06:20:13.276 [info] [Debug - 6:20:13 AM] no definitions found for name "choices" of type 'statement' (45:38)
+2026-10-11 06:20:13.276 [info] [Debug - 6:20:13 AM] no definitions found for name "message" of type 'statement' (45:49)
+2026-10-11 06:20:13.276 [info] [Debug - 6:20:13 AM] no definitions found for name "content" of type 'statement' (45:57)
+2026-10-11 06:20:13.276 [info] [Debug - 6:20:13 AM] no definitions found for name "ExpenseSchema" of type 'statement' (49:17)
+2026-10-11 06:20:13.276 [info] [Debug - 6:20:13 AM] no definitions found for name "ExpenseSchema" of type 'statement' (49:33)
+2026-10-11 06:20:13.277 [info] [Debug - 6:20:13 AM] no definitions found for name "model_validate_json" of type 'statement' (49:47)
+2026-10-11 06:20:13.277 [info] [Debug - 6:20:13 AM] no definitions found for name "transaction_date" of type 'statement' (52:27)
+2026-10-11 06:20:13.277 [info] [Debug - 6:20:13 AM] no definitions found for name "isoformat" of type 'statement' (52:44)
+2026-10-11 06:20:13.277 [info] [Debug - 6:20:13 AM] no definitions found for name "aiosqlite" of type 'statement' (56:19)
+2026-10-11 06:20:13.278 [info] [Debug - 6:20:13 AM] no definitions found for name "connect" of type 'statement' (56:29)
+2026-10-11 06:20:13.278 [info] [Debug - 6:20:13 AM] no definitions found for name "DB_NAME" of type 'statement' (56:37)
+2026-10-11 06:20:13.278 [info] [Debug - 6:20:13 AM] no definitions found for name "execute" of type 'statement' (57:21)
+2026-10-11 06:20:13.278 [info] [Debug - 6:20:13 AM] no definitions found for name "amount" of type 'statement' (64:28)
+2026-10-11 06:20:13.279 [info] [Debug - 6:20:13 AM] no definitions found for name "currency" of type 'statement' (65:28)
+2026-10-11 06:20:13.279 [info] [Debug - 6:20:13 AM] no definitions found for name "transaction_type" of type 'statement' (66:28)
+2026-10-11 06:20:13.279 [info] [Debug - 6:20:13 AM] no definitions found for name "narrative" of type 'statement' (67:28)
+2026-10-11 06:20:13.279 [info] [Debug - 6:20:13 AM] no definitions found for name "commit" of type 'statement' (72:21)
+2026-10-11 06:20:13.280 [info] [Debug - 6:20:13 AM] no definitions found for name "logger" of type 'statement' (75:8)
+2026-10-11 06:20:13.280 [info] [Debug - 6:20:13 AM] no definitions found for name "info" of type 'statement' (75:15)
+2026-10-11 06:20:13.280 [info] [Debug - 6:20:13 AM] no definitions found for name "extra" of type 'statement' (77:12)
+2026-10-11 06:20:13.280 [info] [Debug - 6:20:13 AM] no definitions found for name "transaction_type" of type 'statement' (78:36)
+2026-10-11 06:20:13.280 [info] [Debug - 6:20:13 AM] no definitions found for name "amount" of type 'statement' (79:42)
+2026-10-11 06:20:13.280 [info] [Debug - 6:20:13 AM] no definitions found for name "currency" of type 'statement' (80:32)
+2026-10-11 06:20:13.281 [info] [Debug - 6:20:13 AM] no definitions found for name "logger" of type 'statement' (88:8)
+2026-10-11 06:20:13.281 [info] [Debug - 6:20:13 AM] no definitions found for name "error" of type 'statement' (88:15)
+2026-10-11 06:20:13.281 [info] [Debug - 6:20:13 AM] no definitions found for name "extra" of type 'statement' (88:47)
+2026-10-11 06:20:14.265 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:14.267 [info] [Debug - 6:20:14 AM] no definitions found for name "sqlite3" of type 'statement' (9:9)
+2026-10-11 06:20:14.267 [info] [Debug - 6:20:14 AM] no definitions found for name "connect" of type 'statement' (9:17)
+2026-10-11 06:20:14.268 [info] [Debug - 6:20:14 AM] no definitions found for name "execute" of type 'statement' (12:13)
+2026-10-11 06:20:14.268 [info] [Debug - 6:20:14 AM] no definitions found for name "commit" of type 'statement' (25:13)
+2026-10-11 06:20:14.268 [info] [Debug - 6:20:14 AM] no definitions found for name "logger" of type 'statement' (28:4)
+2026-10-11 06:20:14.268 [info] [Debug - 6:20:14 AM] no definitions found for name "info" of type 'statement' (28:11)
+2026-10-11 06:20:16.089 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X13sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:16.094 [info] [Debug - 6:20:16 AM] no definitions found for name "logger" of type 'statement' (19:8)
+2026-10-11 06:20:16.094 [info] [Debug - 6:20:16 AM] no definitions found for name "info" of type 'statement' (19:15)
+2026-10-11 06:20:16.094 [info] [Debug - 6:20:16 AM] no definitions found for name "extra" of type 'statement' (19:53)
+2026-10-11 06:20:16.095 [info] [Debug - 6:20:16 AM] no definitions found for name "process_and_store_expense" of type 'statement' (22:17)
+2026-10-11 06:20:16.095 [info] [Debug - 6:20:16 AM] no definitions found for name "asyncio" of type 'statement' (25:14)
+2026-10-11 06:20:16.095 [info] [Debug - 6:20:16 AM] no definitions found for name "gather" of type 'statement' (25:22)
+2026-10-11 06:20:16.484 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 101 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X13sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=17:34, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (34) is not in a valid range (0-8) for line 276 ('        \n').
+
+2026-10-11 06:20:16.484 [info] [Error - 6:20:16 AM] Request textDocument/hover failed.
+2026-10-11 06:20:16.484 [info]   Message: ValueError: `column` parameter (34) is not in a valid range (0-8) for line 276 ('        \n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:20:16.870 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X14sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:16.873 [info] [Debug - 6:20:16 AM] no definitions found for name "sqlite3" of type 'statement' (7:9)
+2026-10-11 06:20:16.873 [info] [Debug - 6:20:16 AM] no definitions found for name "connect" of type 'statement' (7:17)
+2026-10-11 06:20:16.874 [info] [Debug - 6:20:16 AM] no definitions found for name "DB_NAME" of type 'statement' (7:25)
+2026-10-11 06:20:16.874 [info] [Debug - 6:20:16 AM] no definitions found for name "cursor" of type 'statement' (8:22)
+2026-10-11 06:20:16.874 [info] [Debug - 6:20:16 AM] no definitions found for name "execute" of type 'statement' (12:15)
+2026-10-11 06:20:16.875 [info] [Debug - 6:20:16 AM] no definitions found for name "fetchall" of type 'statement' (17:22)
+2026-10-11 06:20:16.875 [info] [Debug - 6:20:16 AM] no definitions found for name "plt" of type 'statement' (30:4)
+2026-10-11 06:20:16.875 [info] [Debug - 6:20:16 AM] no definitions found for name "figure" of type 'statement' (30:8)
+2026-10-11 06:20:16.875 [info] [Debug - 6:20:16 AM] no definitions found for name "figsize" of type 'statement' (30:15)
+2026-10-11 06:20:16.876 [info] [Debug - 6:20:16 AM] no definitions found for name "plt" of type 'statement' (33:4)
+2026-10-11 06:20:16.876 [info] [Debug - 6:20:16 AM] no definitions found for name "bar" of type 'statement' (33:8)
+2026-10-11 06:20:16.876 [info] [Debug - 6:20:16 AM] no definitions found for name "color" of type 'statement' (33:28)
+2026-10-11 06:20:16.876 [info] [Debug - 6:20:16 AM] no definitions found for name "edgecolor" of type 'statement' (33:45)
+2026-10-11 06:20:16.876 [info] [Debug - 6:20:16 AM] no definitions found for name "plt" of type 'statement' (36:4)
+2026-10-11 06:20:16.876 [info] [Debug - 6:20:16 AM] no definitions found for name "xlabel" of type 'statement' (36:8)
+2026-10-11 06:20:16.876 [info] [Debug - 6:20:16 AM] no definitions found for name "fontsize" of type 'statement' (36:35)
+2026-10-11 06:20:16.876 [info] [Debug - 6:20:16 AM] no definitions found for name "plt" of type 'statement' (37:4)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "ylabel" of type 'statement' (37:8)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "fontsize" of type 'statement' (37:31)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "plt" of type 'statement' (38:4)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "title" of type 'statement' (38:8)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "fontsize" of type 'statement' (38:52)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "plt" of type 'statement' (42:4)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "xticks" of type 'statement' (42:8)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "rotation" of type 'statement' (42:15)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "ha" of type 'statement' (42:28)
+2026-10-11 06:20:16.877 [info] [Debug - 6:20:16 AM] no definitions found for name "plt" of type 'statement' (45:4)
+2026-10-11 06:20:16.878 [info] [Debug - 6:20:16 AM] no definitions found for name "tight_layout" of type 'statement' (45:8)
+2026-10-11 06:20:16.878 [info] [Debug - 6:20:16 AM] no definitions found for name "plt" of type 'statement' (49:4)
+2026-10-11 06:20:16.878 [info] [Debug - 6:20:16 AM] no definitions found for name "savefig" of type 'statement' (49:8)
+2026-10-11 06:20:16.878 [info] [Debug - 6:20:16 AM] no definitions found for name "plt" of type 'statement' (52:4)
+2026-10-11 06:20:16.878 [info] [Debug - 6:20:16 AM] no definitions found for name "close" of type 'statement' (52:8)
+2026-10-11 06:20:16.878 [info] [Debug - 6:20:16 AM] no definitions found for name "logger" of type 'statement' (56:4)
+2026-10-11 06:20:16.879 [info] [Debug - 6:20:16 AM] no definitions found for name "info" of type 'statement' (56:11)
+2026-10-11 06:20:16.879 [info] [Debug - 6:20:16 AM] no definitions found for name "extra" of type 'statement' (56:56)
+2026-10-11 06:20:19.484 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X15sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:19.486 [info] [Debug - 6:20:19 AM] no definitions found for name "init_db" of type 'statement' (6:4)
+2026-10-11 06:20:19.486 [info] [Debug - 6:20:19 AM] no definitions found for name "run_async_batch_pipeline" of type 'statement' (11:10)
+2026-10-11 06:20:19.486 [info] [Debug - 6:20:19 AM] no definitions found for name "MOCK_USER_INPUTS" of type 'statement' (11:35)
+2026-10-11 06:20:19.487 [info] [Debug - 6:20:19 AM] no definitions found for name "batch_size" of type 'statement' (11:53)
+2026-10-11 06:20:19.487 [info] [Debug - 6:20:19 AM] no definitions found for name "generate_visualization" of type 'statement' (17:4)
+2026-10-11 06:20:19.487 [info] [Debug - 6:20:19 AM] no definitions found for name "json_array_handler" of type 'statement' (21:4)
+2026-10-11 06:20:19.487 [info] [Debug - 6:20:19 AM] no definitions found for name "flush_to_file" of type 'statement' (21:23)
+2026-10-11 06:20:20.012 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X16sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:20.013 [info] [Debug - 6:20:20 AM] no definitions found for name "process_trans" of type 'statement' (1:6)
+2026-10-11 06:20:21.066 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X20sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:21.069 [info] [Debug - 6:20:21 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:20:21.069 [info] [Debug - 6:20:21 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:20:21.069 [info] [Debug - 6:20:21 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:20:21.070 [info] [Debug - 6:20:21 AM] no definitions found for name "cursor" of type 'statement' (14:22)
+2026-10-11 06:20:21.070 [info] [Debug - 6:20:21 AM] no definitions found for name "execute" of type 'statement' (16:15)
+2026-10-11 06:20:21.070 [info] [Debug - 6:20:21 AM] no definitions found for name "fetchall" of type 'statement' (18:22)
+2026-10-11 06:20:21.738 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X21sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:22.336 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:22.338 [info] [Debug - 6:20:22 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:20:22.339 [info] [Debug - 6:20:22 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:20:22.339 [info] [Debug - 6:20:22 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:20:22.339 [info] [Debug - 6:20:22 AM] no definitions found for name "pd" of type 'statement' (15:13)
+2026-10-11 06:20:22.339 [info] [Debug - 6:20:22 AM] no definitions found for name "read_sql_query" of type 'statement' (15:16)
+2026-10-11 06:20:22.340 [info] [Debug - 6:20:22 AM] no definitions found for name "params" of type 'statement' (15:48)
+2026-10-11 06:20:22.965 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X23sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:23.637 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X24sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:26.398 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X16sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:26.399 [info] [Debug - 6:20:26 AM] no definitions found for name "process_trans" of type 'statement' (1:6)
+2026-10-11 06:20:27.370 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X15sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:27.373 [info] [Debug - 6:20:27 AM] no definitions found for name "init_db" of type 'statement' (6:4)
+2026-10-11 06:20:27.373 [info] [Debug - 6:20:27 AM] no definitions found for name "run_async_batch_pipeline" of type 'statement' (11:10)
+2026-10-11 06:20:27.373 [info] [Debug - 6:20:27 AM] no definitions found for name "MOCK_USER_INPUTS" of type 'statement' (11:35)
+2026-10-11 06:20:27.373 [info] [Debug - 6:20:27 AM] no definitions found for name "batch_size" of type 'statement' (11:53)
+2026-10-11 06:20:27.374 [info] [Debug - 6:20:27 AM] no definitions found for name "generate_visualization" of type 'statement' (17:4)
+2026-10-11 06:20:27.374 [info] [Debug - 6:20:27 AM] no definitions found for name "json_array_handler" of type 'statement' (21:4)
+2026-10-11 06:20:27.374 [info] [Debug - 6:20:27 AM] no definitions found for name "flush_to_file" of type 'statement' (21:23)
+2026-10-11 06:20:30.595 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X21sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:33.647 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:33.649 [info] [Debug - 6:20:33 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:20:33.649 [info] [Debug - 6:20:33 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:20:33.649 [info] [Debug - 6:20:33 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:20:33.649 [info] [Debug - 6:20:33 AM] no definitions found for name "pd" of type 'statement' (15:13)
+2026-10-11 06:20:33.650 [info] [Debug - 6:20:33 AM] no definitions found for name "read_sql_query" of type 'statement' (15:16)
+2026-10-11 06:20:33.650 [info] [Debug - 6:20:33 AM] no definitions found for name "params" of type 'statement' (15:48)
+2026-10-11 06:20:34.087 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 126 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=0:46, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (46) is not in a valid range (0-43) for line 386 ('query_expenses_db("select * from expenses")\n').
+
+2026-10-11 06:20:34.087 [info] [Error - 6:20:34 AM] Request textDocument/hover failed.
+2026-10-11 06:20:34.088 [info]   Message: ValueError: `column` parameter (46) is not in a valid range (0-43) for line 386 ('query_expenses_db("select * from expenses")\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:20:34.246 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X23sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:34.440 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 129 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=10:46, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (46) is not in a valid range (0-12) for line 396 ('    Returns:\n').
+
+2026-10-11 06:20:34.440 [info] [Error - 6:20:34 AM] Request textDocument/hover failed.
+2026-10-11 06:20:34.440 [info]   Message: ValueError: `column` parameter (46) is not in a valid range (0-12) for line 396 ('    Returns:\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:20:36.415 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X24sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:37.625 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:37.627 [info] [Debug - 6:20:37 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:20:37.627 [info] [Debug - 6:20:37 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:20:37.627 [info] [Debug - 6:20:37 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:20:37.627 [info] [Debug - 6:20:37 AM] no definitions found for name "pd" of type 'statement' (15:13)
+2026-10-11 06:20:37.628 [info] [Debug - 6:20:37 AM] no definitions found for name "read_sql_query" of type 'statement' (15:16)
+2026-10-11 06:20:37.628 [info] [Debug - 6:20:37 AM] no definitions found for name "params" of type 'statement' (15:48)
+2026-10-11 06:20:48.863 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X21sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:54.020 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X20sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:54.023 [info] [Debug - 6:20:54 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:20:54.023 [info] [Debug - 6:20:54 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:20:54.023 [info] [Debug - 6:20:54 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:20:54.024 [info] [Debug - 6:20:54 AM] no definitions found for name "cursor" of type 'statement' (14:22)
+2026-10-11 06:20:54.024 [info] [Debug - 6:20:54 AM] no definitions found for name "execute" of type 'statement' (16:15)
+2026-10-11 06:20:54.024 [info] [Debug - 6:20:54 AM] no definitions found for name "fetchall" of type 'statement' (18:22)
+2026-10-11 06:20:54.989 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X16sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:54.991 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X15sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:20:54.993 [info] [Debug - 6:20:54 AM] no definitions found for name "process_trans" of type 'statement' (1:6)
+2026-10-11 06:20:54.993 [info] [Debug - 6:20:54 AM] no definitions found for name "init_db" of type 'statement' (6:4)
+2026-10-11 06:20:54.994 [info] [Debug - 6:20:54 AM] no definitions found for name "run_async_batch_pipeline" of type 'statement' (11:10)
+2026-10-11 06:20:54.994 [info] [Debug - 6:20:54 AM] no definitions found for name "MOCK_USER_INPUTS" of type 'statement' (11:35)
+2026-10-11 06:20:54.994 [info] [Debug - 6:20:54 AM] no definitions found for name "batch_size" of type 'statement' (11:53)
+2026-10-11 06:20:54.994 [info] [Debug - 6:20:54 AM] no definitions found for name "generate_visualization" of type 'statement' (17:4)
+2026-10-11 06:20:54.995 [info] [Debug - 6:20:54 AM] no definitions found for name "json_array_handler" of type 'statement' (21:4)
+2026-10-11 06:20:54.995 [info] [Debug - 6:20:54 AM] no definitions found for name "flush_to_file" of type 'statement' (21:23)
+2026-10-11 06:21:10.861 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X14sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:21:10.864 [info] [Debug - 6:21:10 AM] no definitions found for name "sqlite3" of type 'statement' (7:9)
+2026-10-11 06:21:10.865 [info] [Debug - 6:21:10 AM] no definitions found for name "connect" of type 'statement' (7:17)
+2026-10-11 06:21:10.865 [info] [Debug - 6:21:10 AM] no definitions found for name "DB_NAME" of type 'statement' (7:25)
+2026-10-11 06:21:10.865 [info] [Debug - 6:21:10 AM] no definitions found for name "cursor" of type 'statement' (8:22)
+2026-10-11 06:21:10.865 [info] [Debug - 6:21:10 AM] no definitions found for name "execute" of type 'statement' (12:15)
+2026-10-11 06:21:10.866 [info] [Debug - 6:21:10 AM] no definitions found for name "fetchall" of type 'statement' (17:22)
+2026-10-11 06:21:10.866 [info] [Debug - 6:21:10 AM] no definitions found for name "plt" of type 'statement' (30:4)
+2026-10-11 06:21:10.867 [info] [Debug - 6:21:10 AM] no definitions found for name "figure" of type 'statement' (30:8)
+2026-10-11 06:21:10.867 [info] [Debug - 6:21:10 AM] no definitions found for name "figsize" of type 'statement' (30:15)
+2026-10-11 06:21:10.867 [info] [Debug - 6:21:10 AM] no definitions found for name "plt" of type 'statement' (33:4)
+2026-10-11 06:21:10.867 [info] [Debug - 6:21:10 AM] no definitions found for name "bar" of type 'statement' (33:8)
+2026-10-11 06:21:10.867 [info] [Debug - 6:21:10 AM] no definitions found for name "color" of type 'statement' (33:28)
+2026-10-11 06:21:10.867 [info] [Debug - 6:21:10 AM] no definitions found for name "edgecolor" of type 'statement' (33:45)
+2026-10-11 06:21:10.867 [info] [Debug - 6:21:10 AM] no definitions found for name "plt" of type 'statement' (36:4)
+2026-10-11 06:21:10.867 [info] [Debug - 6:21:10 AM] no definitions found for name "xlabel" of type 'statement' (36:8)
+2026-10-11 06:21:10.867 [info] [Debug - 6:21:10 AM] no definitions found for name "fontsize" of type 'statement' (36:35)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "plt" of type 'statement' (37:4)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "ylabel" of type 'statement' (37:8)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "fontsize" of type 'statement' (37:31)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "plt" of type 'statement' (38:4)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "title" of type 'statement' (38:8)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "fontsize" of type 'statement' (38:52)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "plt" of type 'statement' (42:4)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "xticks" of type 'statement' (42:8)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "rotation" of type 'statement' (42:15)
+2026-10-11 06:21:10.868 [info] [Debug - 6:21:10 AM] no definitions found for name "ha" of type 'statement' (42:28)
+2026-10-11 06:21:10.869 [info] [Debug - 6:21:10 AM] no definitions found for name "plt" of type 'statement' (45:4)
+2026-10-11 06:21:10.869 [info] [Debug - 6:21:10 AM] no definitions found for name "tight_layout" of type 'statement' (45:8)
+2026-10-11 06:21:10.869 [info] [Debug - 6:21:10 AM] no definitions found for name "plt" of type 'statement' (49:4)
+2026-10-11 06:21:10.869 [info] [Debug - 6:21:10 AM] no definitions found for name "savefig" of type 'statement' (49:8)
+2026-10-11 06:21:10.869 [info] [Debug - 6:21:10 AM] no definitions found for name "plt" of type 'statement' (52:4)
+2026-10-11 06:21:10.869 [info] [Debug - 6:21:10 AM] no definitions found for name "close" of type 'statement' (52:8)
+2026-10-11 06:21:10.869 [info] [Debug - 6:21:10 AM] no definitions found for name "logger" of type 'statement' (56:4)
+2026-10-11 06:21:10.870 [info] [Debug - 6:21:10 AM] no definitions found for name "info" of type 'statement' (56:11)
+2026-10-11 06:21:10.870 [info] [Debug - 6:21:10 AM] no definitions found for name "extra" of type 'statement' (56:56)
+2026-10-11 06:21:12.172 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X13sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:21:12.176 [info] [Debug - 6:21:12 AM] no definitions found for name "logger" of type 'statement' (19:8)
+2026-10-11 06:21:12.176 [info] [Debug - 6:21:12 AM] no definitions found for name "info" of type 'statement' (19:15)
+2026-10-11 06:21:12.176 [info] [Debug - 6:21:12 AM] no definitions found for name "extra" of type 'statement' (19:53)
+2026-10-11 06:21:12.177 [info] [Debug - 6:21:12 AM] no definitions found for name "process_and_store_expense" of type 'statement' (22:17)
+2026-10-11 06:21:12.177 [info] [Debug - 6:21:12 AM] no definitions found for name "asyncio" of type 'statement' (25:14)
+2026-10-11 06:21:12.177 [info] [Debug - 6:21:12 AM] no definitions found for name "gather" of type 'statement' (25:22)
+2026-10-11 06:21:12.778 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X12sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:21:12.781 [info] [Debug - 6:21:12 AM] no definitions found for name "logger" of type 'statement' (7:8)
+2026-10-11 06:21:12.782 [info] [Debug - 6:21:12 AM] no definitions found for name "info" of type 'statement' (7:15)
+2026-10-11 06:21:12.782 [info] [Debug - 6:21:12 AM] no definitions found for name "extra" of type 'statement' (7:53)
+2026-10-11 06:21:12.782 [info] [Debug - 6:21:12 AM] no definitions found for name "date" of type 'statement' (10:27)
+2026-10-11 06:21:12.782 [info] [Debug - 6:21:12 AM] no definitions found for name "today" of type 'statement' (10:32)
+2026-10-11 06:21:12.782 [info] [Debug - 6:21:12 AM] no definitions found for name "strftime" of type 'statement' (10:40)
+2026-10-11 06:21:12.783 [info] [Debug - 6:21:12 AM] no definitions found for name "client" of type 'statement' (32:27)
+2026-10-11 06:21:12.783 [info] [Debug - 6:21:12 AM] no definitions found for name "chat" of type 'statement' (32:34)
+2026-10-11 06:21:12.783 [info] [Debug - 6:21:12 AM] no definitions found for name "completions" of type 'statement' (32:39)
+2026-10-11 06:21:12.783 [info] [Debug - 6:21:12 AM] no definitions found for name "create" of type 'statement' (32:51)
+2026-10-11 06:21:12.783 [info] [Debug - 6:21:12 AM] no definitions found for name "model" of type 'statement' (33:12)
+2026-10-11 06:21:12.783 [info] [Debug - 6:21:12 AM] no definitions found for name "messages" of type 'statement' (34:12)
+2026-10-11 06:21:12.784 [info] [Debug - 6:21:12 AM] no definitions found for name "response_format" of type 'statement' (41:12)
+2026-10-11 06:21:12.784 [info] [Debug - 6:21:12 AM] no definitions found for name "choices" of type 'statement' (45:38)
+2026-10-11 06:21:12.784 [info] [Debug - 6:21:12 AM] no definitions found for name "message" of type 'statement' (45:49)
+2026-10-11 06:21:12.784 [info] [Debug - 6:21:12 AM] no definitions found for name "content" of type 'statement' (45:57)
+2026-10-11 06:21:12.785 [info] [Debug - 6:21:12 AM] no definitions found for name "ExpenseSchema" of type 'statement' (49:17)
+2026-10-11 06:21:12.785 [info] [Debug - 6:21:12 AM] no definitions found for name "ExpenseSchema" of type 'statement' (49:33)
+2026-10-11 06:21:12.785 [info] [Debug - 6:21:12 AM] no definitions found for name "model_validate_json" of type 'statement' (49:47)
+2026-10-11 06:21:12.786 [info] [Debug - 6:21:12 AM] no definitions found for name "transaction_date" of type 'statement' (52:27)
+2026-10-11 06:21:12.786 [info] [Debug - 6:21:12 AM] no definitions found for name "isoformat" of type 'statement' (52:44)
+2026-10-11 06:21:12.786 [info] [Debug - 6:21:12 AM] no definitions found for name "aiosqlite" of type 'statement' (56:19)
+2026-10-11 06:21:12.787 [info] [Debug - 6:21:12 AM] no definitions found for name "connect" of type 'statement' (56:29)
+2026-10-11 06:21:12.787 [info] [Debug - 6:21:12 AM] no definitions found for name "DB_NAME" of type 'statement' (56:37)
+2026-10-11 06:21:12.787 [info] [Debug - 6:21:12 AM] no definitions found for name "execute" of type 'statement' (57:21)
+2026-10-11 06:21:12.787 [info] [Debug - 6:21:12 AM] no definitions found for name "amount" of type 'statement' (64:28)
+2026-10-11 06:21:12.788 [info] [Debug - 6:21:12 AM] no definitions found for name "currency" of type 'statement' (65:28)
+2026-10-11 06:21:12.788 [info] [Debug - 6:21:12 AM] no definitions found for name "transaction_type" of type 'statement' (66:28)
+2026-10-11 06:21:12.788 [info] [Debug - 6:21:12 AM] no definitions found for name "narrative" of type 'statement' (67:28)
+2026-10-11 06:21:12.789 [info] [Debug - 6:21:12 AM] no definitions found for name "commit" of type 'statement' (72:21)
+2026-10-11 06:21:12.789 [info] [Debug - 6:21:12 AM] no definitions found for name "logger" of type 'statement' (75:8)
+2026-10-11 06:21:12.789 [info] [Debug - 6:21:12 AM] no definitions found for name "info" of type 'statement' (75:15)
+2026-10-11 06:21:12.789 [info] [Debug - 6:21:12 AM] no definitions found for name "extra" of type 'statement' (77:12)
+2026-10-11 06:21:12.789 [info] [Debug - 6:21:12 AM] no definitions found for name "transaction_type" of type 'statement' (78:36)
+2026-10-11 06:21:12.790 [info] [Debug - 6:21:12 AM] no definitions found for name "amount" of type 'statement' (79:42)
+2026-10-11 06:21:12.790 [info] [Debug - 6:21:12 AM] no definitions found for name "currency" of type 'statement' (80:32)
+2026-10-11 06:21:12.790 [info] [Debug - 6:21:12 AM] no definitions found for name "logger" of type 'statement' (88:8)
+2026-10-11 06:21:12.790 [info] [Debug - 6:21:12 AM] no definitions found for name "error" of type 'statement' (88:15)
+2026-10-11 06:21:12.790 [info] [Debug - 6:21:12 AM] no definitions found for name "extra" of type 'statement' (88:47)
+2026-10-11 06:21:14.910 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:21:14.912 [info] [Debug - 6:21:14 AM] no definitions found for name "sqlite3" of type 'statement' (9:9)
+2026-10-11 06:21:14.912 [info] [Debug - 6:21:14 AM] no definitions found for name "connect" of type 'statement' (9:17)
+2026-10-11 06:21:14.912 [info] [Debug - 6:21:14 AM] no definitions found for name "execute" of type 'statement' (12:13)
+2026-10-11 06:21:14.913 [info] [Debug - 6:21:14 AM] no definitions found for name "commit" of type 'statement' (25:13)
+2026-10-11 06:21:14.913 [info] [Debug - 6:21:14 AM] no definitions found for name "logger" of type 'statement' (28:4)
+2026-10-11 06:21:14.913 [info] [Debug - 6:21:14 AM] no definitions found for name "info" of type 'statement' (28:11)
+2026-10-11 06:21:16.840 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:21:16.843 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:21:16.863 [info] [Debug - 6:21:16 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (14:19)
+2026-10-11 06:21:16.876 [info] [Debug - 6:21:16 AM] no definitions found for name "module Field" of type 'module' (16:32)
+2026-10-11 06:21:17.283 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-21:60
+2026-10-11 06:21:17.296 [info] [Debug - 6:21:17 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (14:19)
+2026-10-11 06:21:17.309 [info] [Debug - 6:21:17 AM] no definitions found for name "module Field" of type 'module' (16:32)
+2026-10-11 06:29:14.676 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:14.680 [info] [Debug - 6:29:14 AM] no definitions found for name "logging" of type 'statement' (3:27)
+2026-10-11 06:29:14.681 [info] [Debug - 6:29:14 AM] no definitions found for name "Handler" of type 'statement' (3:35)
+2026-10-11 06:29:14.681 [info] [Debug - 6:29:14 AM] no definitions found for name "__init__" of type 'statement' (8:16)
+2026-10-11 06:29:14.683 [info] [Debug - 6:29:14 AM] no definitions found for name "jsonlogger" of type 'statement' (13:25)
+2026-10-11 06:29:14.683 [info] [Debug - 6:29:14 AM] no definitions found for name "JsonFormatter" of type 'statement' (13:36)
+2026-10-11 06:29:14.684 [info] [Debug - 6:29:14 AM] no definitions found for name "format" of type 'statement' (22:43)
+2026-10-11 06:29:14.700 [info] [Debug - 6:29:14 AM] no definitions found for name "json" of type 'statement' (25:32)
+2026-10-11 06:29:14.700 [info] [Debug - 6:29:14 AM] no definitions found for name "loads" of type 'statement' (25:37)
+2026-10-11 06:29:14.701 [info] [Debug - 6:29:14 AM] no definitions found for name "handleError" of type 'statement' (28:17)
+2026-10-11 06:29:14.702 [info] [Debug - 6:29:14 AM] multiple definitions found for name "encoding" of type 'statement' (33:38):
+ <Name name='encoding', description='param encoding: Optional[str]=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: Optional[str]=...'>
+2026-10-11 06:29:14.702 [info] [Debug - 6:29:14 AM] no definitions found for name "json" of type 'statement' (35:12)
+2026-10-11 06:29:14.703 [info] [Debug - 6:29:14 AM] no definitions found for name "dump" of type 'statement' (35:17)
+2026-10-11 06:29:14.703 [info] [Debug - 6:29:14 AM] no definitions found for name "indent" of type 'statement' (35:39)
+2026-10-11 06:29:17.354 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:17.357 [info] [Debug - 6:29:17 AM] no definitions found for name "logging" of type 'statement' (3:27)
+2026-10-11 06:29:17.358 [info] [Debug - 6:29:17 AM] no definitions found for name "Handler" of type 'statement' (3:35)
+2026-10-11 06:29:17.358 [info] [Debug - 6:29:17 AM] no definitions found for name "__init__" of type 'statement' (8:16)
+2026-10-11 06:29:17.360 [info] [Debug - 6:29:17 AM] no definitions found for name "jsonlogger" of type 'statement' (13:25)
+2026-10-11 06:29:17.360 [info] [Debug - 6:29:17 AM] no definitions found for name "JsonFormatter" of type 'statement' (13:36)
+2026-10-11 06:29:17.361 [info] [Debug - 6:29:17 AM] no definitions found for name "format" of type 'statement' (22:43)
+2026-10-11 06:29:17.377 [info] [Debug - 6:29:17 AM] no definitions found for name "json" of type 'statement' (25:32)
+2026-10-11 06:29:17.378 [info] [Debug - 6:29:17 AM] no definitions found for name "loads" of type 'statement' (25:37)
+2026-10-11 06:29:17.378 [info] [Debug - 6:29:17 AM] no definitions found for name "handleError" of type 'statement' (28:17)
+2026-10-11 06:29:17.380 [info] [Debug - 6:29:17 AM] multiple definitions found for name "encoding" of type 'statement' (33:38):
+ <Name name='encoding', description='param encoding: Optional[str]=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: Optional[str]=...'>
+2026-10-11 06:29:17.380 [info] [Debug - 6:29:17 AM] no definitions found for name "json" of type 'statement' (35:12)
+2026-10-11 06:29:17.380 [info] [Debug - 6:29:17 AM] no definitions found for name "dump" of type 'statement' (35:17)
+2026-10-11 06:29:17.381 [info] [Debug - 6:29:17 AM] no definitions found for name "indent" of type 'statement' (35:39)
+2026-10-11 06:29:17.677 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:17.679 [info] [Debug - 6:29:17 AM] no definitions found for name "logging" of type 'statement' (3:9)
+2026-10-11 06:29:17.679 [info] [Debug - 6:29:17 AM] no definitions found for name "getLogger" of type 'statement' (3:17)
+2026-10-11 06:29:17.680 [info] [Debug - 6:29:17 AM] no definitions found for name "setLevel" of type 'statement' (8:7)
+2026-10-11 06:29:17.680 [info] [Debug - 6:29:17 AM] no definitions found for name "logging" of type 'statement' (8:16)
+2026-10-11 06:29:17.680 [info] [Debug - 6:29:17 AM] no definitions found for name "INFO" of type 'statement' (8:24)
+2026-10-11 06:29:17.680 [info] [Debug - 6:29:17 AM] no definitions found for name "JSONArrayListHandler" of type 'statement' (12:21)
+2026-10-11 06:29:17.680 [info] [Debug - 6:29:17 AM] no definitions found for name "addHandler" of type 'statement' (17:7)
+2026-10-11 06:29:17.992 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:17.994 [info] [Debug - 6:29:17 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-11 06:29:18.625 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:18.628 [info] [Debug - 6:29:18 AM] no definitions found for name "BaseModel" of type 'statement' (3:20)
+2026-10-11 06:29:18.628 [info] [Debug - 6:29:18 AM] no definitions found for name "date" of type 'statement' (7:22)
+2026-10-11 06:29:18.628 [info] [Debug - 6:29:18 AM] no definitions found for name "Field" of type 'statement' (7:29)
+2026-10-11 06:29:18.628 [info] [Debug - 6:29:18 AM] no definitions found for name "description" of type 'statement' (8:8)
+2026-10-11 06:29:18.629 [info] [Debug - 6:29:18 AM] no definitions found for name "Field" of type 'statement' (12:20)
+2026-10-11 06:29:18.629 [info] [Debug - 6:29:18 AM] no definitions found for name "description" of type 'statement' (13:8)
+2026-10-11 06:29:18.629 [info] [Debug - 6:29:18 AM] no definitions found for name "Field" of type 'statement' (17:20)
+2026-10-11 06:29:18.629 [info] [Debug - 6:29:18 AM] no definitions found for name "description" of type 'statement' (18:8)
+2026-10-11 06:29:18.629 [info] [Debug - 6:29:18 AM] no definitions found for name "Field" of type 'statement' (22:28)
+2026-10-11 06:29:18.630 [info] [Debug - 6:29:18 AM] no definitions found for name "description" of type 'statement' (23:8)
+2026-10-11 06:29:18.630 [info] [Debug - 6:29:18 AM] no definitions found for name "Field" of type 'statement' (27:21)
+2026-10-11 06:29:18.630 [info] [Debug - 6:29:18 AM] no definitions found for name "description" of type 'statement' (28:8)
+2026-10-11 06:29:18.630 [info] [Debug - 6:29:18 AM] no definitions found for name "field_validator" of type 'statement' (32:5)
+2026-10-11 06:29:18.630 [info] [Debug - 6:29:18 AM] no definitions found for name "mode" of type 'statement' (32:41)
+2026-10-11 06:29:19.083 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-42:20
+2026-10-11 06:29:19.088 [info] [Debug - 6:29:19 AM] no definitions found for name "BaseModel" of type 'statement' (3:20)
+2026-10-11 06:29:19.088 [info] [Debug - 6:29:19 AM] no definitions found for name "date" of type 'statement' (7:22)
+2026-10-11 06:29:19.088 [info] [Debug - 6:29:19 AM] no definitions found for name "Field" of type 'statement' (7:29)
+2026-10-11 06:29:19.088 [info] [Debug - 6:29:19 AM] no definitions found for name "description" of type 'statement' (8:8)
+2026-10-11 06:29:19.089 [info] [Debug - 6:29:19 AM] no definitions found for name "Field" of type 'statement' (12:20)
+2026-10-11 06:29:19.089 [info] [Debug - 6:29:19 AM] no definitions found for name "description" of type 'statement' (13:8)
+2026-10-11 06:29:19.089 [info] [Debug - 6:29:19 AM] no definitions found for name "Field" of type 'statement' (17:20)
+2026-10-11 06:29:19.090 [info] [Debug - 6:29:19 AM] no definitions found for name "description" of type 'statement' (18:8)
+2026-10-11 06:29:19.090 [info] [Debug - 6:29:19 AM] no definitions found for name "Field" of type 'statement' (22:28)
+2026-10-11 06:29:19.090 [info] [Debug - 6:29:19 AM] no definitions found for name "description" of type 'statement' (23:8)
+2026-10-11 06:29:19.091 [info] [Debug - 6:29:19 AM] no definitions found for name "Field" of type 'statement' (27:21)
+2026-10-11 06:29:19.091 [info] [Debug - 6:29:19 AM] no definitions found for name "description" of type 'statement' (28:8)
+2026-10-11 06:29:19.091 [info] [Debug - 6:29:19 AM] no definitions found for name "field_validator" of type 'statement' (32:5)
+2026-10-11 06:29:19.091 [info] [Debug - 6:29:19 AM] no definitions found for name "mode" of type 'statement' (32:41)
+2026-10-11 06:29:19.829 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "176"
+
+2026-10-11 06:29:19.830 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "178"
+
+2026-10-11 06:29:19.938 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "180"
+
+2026-10-11 06:29:19.938 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "182"
+
+2026-10-11 06:29:20.235 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "184"
+
+2026-10-11 06:29:20.235 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "186"
+
+2026-10-11 06:29:20.526 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "188"
+
+2026-10-11 06:29:20.704 [info] [Debug - 6:29:20 AM] no definitions found for name "lower" of type 'statement' (39:45)
+2026-10-11 06:29:20.704 [info] [Debug - 6:29:20 AM] no definitions found for name "strip" of type 'statement' (39:79)
+2026-10-11 06:29:20.704 [info] [Debug - 6:29:20 AM] no definitions found for name "date" of type 'statement' (40:19)
+2026-10-11 06:29:20.704 [info] [Debug - 6:29:20 AM] no definitions found for name "today" of type 'statement' (40:24)
+2026-10-11 06:29:20.705 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:20.707 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:20.708 [info] [Debug - 6:29:20 AM] no definitions found for name "sqlite3" of type 'statement' (9:9)
+2026-10-11 06:29:20.708 [info] [Debug - 6:29:20 AM] no definitions found for name "connect" of type 'statement' (9:17)
+2026-10-11 06:29:20.709 [info] [Debug - 6:29:20 AM] no definitions found for name "execute" of type 'statement' (12:13)
+2026-10-11 06:29:20.709 [info] [Debug - 6:29:20 AM] no definitions found for name "commit" of type 'statement' (25:13)
+2026-10-11 06:29:20.709 [info] [Debug - 6:29:20 AM] no definitions found for name "logger" of type 'statement' (28:4)
+2026-10-11 06:29:20.710 [info] [Debug - 6:29:20 AM] no definitions found for name "info" of type 'statement' (28:11)
+2026-10-11 06:29:20.713 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X12sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:20.717 [info] [Debug - 6:29:20 AM] no definitions found for name "logger" of type 'statement' (7:8)
+2026-10-11 06:29:20.718 [info] [Debug - 6:29:20 AM] no definitions found for name "info" of type 'statement' (7:15)
+2026-10-11 06:29:20.718 [info] [Debug - 6:29:20 AM] no definitions found for name "extra" of type 'statement' (7:53)
+2026-10-11 06:29:20.718 [info] [Debug - 6:29:20 AM] no definitions found for name "date" of type 'statement' (10:27)
+2026-10-11 06:29:20.718 [info] [Debug - 6:29:20 AM] no definitions found for name "today" of type 'statement' (10:32)
+2026-10-11 06:29:20.718 [info] [Debug - 6:29:20 AM] no definitions found for name "strftime" of type 'statement' (10:40)
+2026-10-11 06:29:20.719 [info] [Debug - 6:29:20 AM] no definitions found for name "client" of type 'statement' (32:27)
+2026-10-11 06:29:20.719 [info] [Debug - 6:29:20 AM] no definitions found for name "chat" of type 'statement' (32:34)
+2026-10-11 06:29:20.719 [info] [Debug - 6:29:20 AM] no definitions found for name "completions" of type 'statement' (32:39)
+2026-10-11 06:29:20.719 [info] [Debug - 6:29:20 AM] no definitions found for name "create" of type 'statement' (32:51)
+2026-10-11 06:29:20.719 [info] [Debug - 6:29:20 AM] no definitions found for name "model" of type 'statement' (33:12)
+2026-10-11 06:29:20.719 [info] [Debug - 6:29:20 AM] no definitions found for name "messages" of type 'statement' (34:12)
+2026-10-11 06:29:20.719 [info] [Debug - 6:29:20 AM] no definitions found for name "response_format" of type 'statement' (41:12)
+2026-10-11 06:29:20.720 [info] [Debug - 6:29:20 AM] no definitions found for name "choices" of type 'statement' (45:38)
+2026-10-11 06:29:20.720 [info] [Debug - 6:29:20 AM] no definitions found for name "message" of type 'statement' (45:49)
+2026-10-11 06:29:20.720 [info] [Debug - 6:29:20 AM] no definitions found for name "content" of type 'statement' (45:57)
+2026-10-11 06:29:20.720 [info] [Debug - 6:29:20 AM] no definitions found for name "ExpenseSchema" of type 'statement' (49:17)
+2026-10-11 06:29:20.721 [info] [Debug - 6:29:20 AM] no definitions found for name "ExpenseSchema" of type 'statement' (49:33)
+2026-10-11 06:29:20.721 [info] [Debug - 6:29:20 AM] no definitions found for name "model_validate_json" of type 'statement' (49:47)
+2026-10-11 06:29:20.721 [info] [Debug - 6:29:20 AM] no definitions found for name "transaction_date" of type 'statement' (52:27)
+2026-10-11 06:29:20.722 [info] [Debug - 6:29:20 AM] no definitions found for name "isoformat" of type 'statement' (52:44)
+2026-10-11 06:29:20.722 [info] [Debug - 6:29:20 AM] no definitions found for name "aiosqlite" of type 'statement' (56:19)
+2026-10-11 06:29:20.722 [info] [Debug - 6:29:20 AM] no definitions found for name "connect" of type 'statement' (56:29)
+2026-10-11 06:29:20.722 [info] [Debug - 6:29:20 AM] no definitions found for name "DB_NAME" of type 'statement' (56:37)
+2026-10-11 06:29:20.722 [info] [Debug - 6:29:20 AM] no definitions found for name "execute" of type 'statement' (57:21)
+2026-10-11 06:29:20.723 [info] [Debug - 6:29:20 AM] no definitions found for name "amount" of type 'statement' (64:28)
+2026-10-11 06:29:20.723 [info] [Debug - 6:29:20 AM] no definitions found for name "currency" of type 'statement' (65:28)
+2026-10-11 06:29:20.723 [info] [Debug - 6:29:20 AM] no definitions found for name "transaction_type" of type 'statement' (66:28)
+2026-10-11 06:29:20.723 [info] [Debug - 6:29:20 AM] no definitions found for name "narrative" of type 'statement' (67:28)
+2026-10-11 06:29:20.724 [info] [Debug - 6:29:20 AM] no definitions found for name "commit" of type 'statement' (72:21)
+2026-10-11 06:29:20.724 [info] [Debug - 6:29:20 AM] no definitions found for name "logger" of type 'statement' (75:8)
+2026-10-11 06:29:20.724 [info] [Debug - 6:29:20 AM] no definitions found for name "info" of type 'statement' (75:15)
+2026-10-11 06:29:20.724 [info] [Debug - 6:29:20 AM] no definitions found for name "extra" of type 'statement' (77:12)
+2026-10-11 06:29:20.725 [info] [Debug - 6:29:20 AM] no definitions found for name "transaction_type" of type 'statement' (78:36)
+2026-10-11 06:29:20.725 [info] [Debug - 6:29:20 AM] no definitions found for name "amount" of type 'statement' (79:42)
+2026-10-11 06:29:20.725 [info] [Debug - 6:29:20 AM] no definitions found for name "currency" of type 'statement' (80:32)
+2026-10-11 06:29:20.726 [info] [Debug - 6:29:20 AM] no definitions found for name "logger" of type 'statement' (88:8)
+2026-10-11 06:29:20.726 [info] [Debug - 6:29:20 AM] no definitions found for name "error" of type 'statement' (88:15)
+2026-10-11 06:29:20.726 [info] [Debug - 6:29:20 AM] no definitions found for name "extra" of type 'statement' (88:47)
+2026-10-11 06:29:20.728 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X13sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:20.732 [info] [Debug - 6:29:20 AM] no definitions found for name "logger" of type 'statement' (19:8)
+2026-10-11 06:29:20.733 [info] [Debug - 6:29:20 AM] no definitions found for name "info" of type 'statement' (19:15)
+2026-10-11 06:29:20.733 [info] [Debug - 6:29:20 AM] no definitions found for name "extra" of type 'statement' (19:53)
+2026-10-11 06:29:20.733 [info] [Debug - 6:29:20 AM] no definitions found for name "process_and_store_expense" of type 'statement' (22:17)
+2026-10-11 06:29:20.734 [info] [Debug - 6:29:20 AM] no definitions found for name "asyncio" of type 'statement' (25:14)
+2026-10-11 06:29:20.734 [info] [Debug - 6:29:20 AM] no definitions found for name "gather" of type 'statement' (25:22)
+2026-10-11 06:29:20.738 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X14sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:20.741 [info] [Debug - 6:29:20 AM] no definitions found for name "sqlite3" of type 'statement' (7:9)
+2026-10-11 06:29:20.742 [info] [Debug - 6:29:20 AM] no definitions found for name "connect" of type 'statement' (7:17)
+2026-10-11 06:29:20.742 [info] [Debug - 6:29:20 AM] no definitions found for name "DB_NAME" of type 'statement' (7:25)
+2026-10-11 06:29:20.742 [info] [Debug - 6:29:20 AM] no definitions found for name "cursor" of type 'statement' (8:22)
+2026-10-11 06:29:20.742 [info] [Debug - 6:29:20 AM] no definitions found for name "execute" of type 'statement' (12:15)
+2026-10-11 06:29:20.743 [info] [Debug - 6:29:20 AM] no definitions found for name "fetchall" of type 'statement' (17:22)
+2026-10-11 06:29:20.743 [info] [Debug - 6:29:20 AM] no definitions found for name "plt" of type 'statement' (30:4)
+2026-10-11 06:29:20.744 [info] [Debug - 6:29:20 AM] no definitions found for name "figure" of type 'statement' (30:8)
+2026-10-11 06:29:20.744 [info] [Debug - 6:29:20 AM] no definitions found for name "figsize" of type 'statement' (30:15)
+2026-10-11 06:29:20.744 [info] [Debug - 6:29:20 AM] no definitions found for name "plt" of type 'statement' (33:4)
+2026-10-11 06:29:20.744 [info] [Debug - 6:29:20 AM] no definitions found for name "bar" of type 'statement' (33:8)
+2026-10-11 06:29:20.744 [info] [Debug - 6:29:20 AM] no definitions found for name "color" of type 'statement' (33:28)
+2026-10-11 06:29:20.745 [info] [Debug - 6:29:20 AM] no definitions found for name "edgecolor" of type 'statement' (33:45)
+2026-10-11 06:29:20.745 [info] [Debug - 6:29:20 AM] no definitions found for name "plt" of type 'statement' (36:4)
+2026-10-11 06:29:20.745 [info] [Debug - 6:29:20 AM] no definitions found for name "xlabel" of type 'statement' (36:8)
+2026-10-11 06:29:20.745 [info] [Debug - 6:29:20 AM] no definitions found for name "fontsize" of type 'statement' (36:35)
+2026-10-11 06:29:20.745 [info] [Debug - 6:29:20 AM] no definitions found for name "plt" of type 'statement' (37:4)
+2026-10-11 06:29:20.745 [info] [Debug - 6:29:20 AM] no definitions found for name "ylabel" of type 'statement' (37:8)
+2026-10-11 06:29:20.745 [info] [Debug - 6:29:20 AM] no definitions found for name "fontsize" of type 'statement' (37:31)
+2026-10-11 06:29:20.745 [info] [Debug - 6:29:20 AM] no definitions found for name "plt" of type 'statement' (38:4)
+2026-10-11 06:29:20.746 [info] [Debug - 6:29:20 AM] no definitions found for name "title" of type 'statement' (38:8)
+2026-10-11 06:29:20.746 [info] [Debug - 6:29:20 AM] no definitions found for name "fontsize" of type 'statement' (38:52)
+2026-10-11 06:29:20.746 [info] [Debug - 6:29:20 AM] no definitions found for name "plt" of type 'statement' (42:4)
+2026-10-11 06:29:20.746 [info] [Debug - 6:29:20 AM] no definitions found for name "xticks" of type 'statement' (42:8)
+2026-10-11 06:29:20.746 [info] [Debug - 6:29:20 AM] no definitions found for name "rotation" of type 'statement' (42:15)
+2026-10-11 06:29:20.746 [info] [Debug - 6:29:20 AM] no definitions found for name "ha" of type 'statement' (42:28)
+2026-10-11 06:29:20.746 [info] [Debug - 6:29:20 AM] no definitions found for name "plt" of type 'statement' (45:4)
+2026-10-11 06:29:20.746 [info] [Debug - 6:29:20 AM] no definitions found for name "tight_layout" of type 'statement' (45:8)
+2026-10-11 06:29:20.746 [info] [Debug - 6:29:20 AM] no definitions found for name "plt" of type 'statement' (49:4)
+2026-10-11 06:29:20.747 [info] [Debug - 6:29:20 AM] no definitions found for name "savefig" of type 'statement' (49:8)
+2026-10-11 06:29:20.747 [info] [Debug - 6:29:20 AM] no definitions found for name "plt" of type 'statement' (52:4)
+2026-10-11 06:29:20.747 [info] [Debug - 6:29:20 AM] no definitions found for name "close" of type 'statement' (52:8)
+2026-10-11 06:29:20.747 [info] [Debug - 6:29:20 AM] no definitions found for name "logger" of type 'statement' (56:4)
+2026-10-11 06:29:20.747 [info] [Debug - 6:29:20 AM] no definitions found for name "info" of type 'statement' (56:11)
+2026-10-11 06:29:20.747 [info] [Debug - 6:29:20 AM] no definitions found for name "extra" of type 'statement' (56:56)
+2026-10-11 06:29:20.750 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X15sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:20.751 [info] [Debug - 6:29:20 AM] no definitions found for name "init_db" of type 'statement' (6:4)
+2026-10-11 06:29:20.751 [info] [Debug - 6:29:20 AM] no definitions found for name "run_async_batch_pipeline" of type 'statement' (11:10)
+2026-10-11 06:29:20.752 [info] [Debug - 6:29:20 AM] no definitions found for name "MOCK_USER_INPUTS" of type 'statement' (11:35)
+2026-10-11 06:29:20.752 [info] [Debug - 6:29:20 AM] no definitions found for name "batch_size" of type 'statement' (11:53)
+2026-10-11 06:29:20.752 [info] [Debug - 6:29:20 AM] no definitions found for name "generate_visualization" of type 'statement' (17:4)
+2026-10-11 06:29:20.752 [info] [Debug - 6:29:20 AM] no definitions found for name "json_array_handler" of type 'statement' (21:4)
+2026-10-11 06:29:20.752 [info] [Debug - 6:29:20 AM] no definitions found for name "flush_to_file" of type 'statement' (21:23)
+2026-10-11 06:29:20.753 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X16sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:20.755 [info] [Debug - 6:29:20 AM] no definitions found for name "process_trans" of type 'statement' (1:6)
+2026-10-11 06:29:20.802 [info] [Debug - 6:29:20 AM] no definitions found for name "lower" of type 'statement' (39:45)
+2026-10-11 06:29:20.802 [info] [Debug - 6:29:20 AM] no definitions found for name "value" of type 'statement' (39:73)
+2026-10-11 06:29:20.802 [info] [Debug - 6:29:20 AM] no definitions found for name "strip" of type 'statement' (39:79)
+2026-10-11 06:29:20.802 [info] [Debug - 6:29:20 AM] no definitions found for name "date" of type 'statement' (40:19)
+2026-10-11 06:29:20.803 [info] [Debug - 6:29:20 AM] no definitions found for name "today" of type 'statement' (40:24)
+2026-10-11 06:29:20.803 [info] [Debug - 6:29:20 AM] no definitions found for name "value" of type 'statement' (43:15)
+2026-10-11 06:29:20.844 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X15sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-21:74
+2026-10-11 06:29:20.846 [info] [Debug - 6:29:20 AM] no definitions found for name "init_db" of type 'statement' (6:4)
+2026-10-11 06:29:20.846 [info] [Debug - 6:29:20 AM] no definitions found for name "run_async_batch_pipeline" of type 'statement' (11:10)
+2026-10-11 06:29:20.846 [info] [Debug - 6:29:20 AM] no definitions found for name "MOCK_USER_INPUTS" of type 'statement' (11:35)
+2026-10-11 06:29:20.847 [info] [Debug - 6:29:20 AM] no definitions found for name "batch_size" of type 'statement' (11:53)
+2026-10-11 06:29:20.847 [info] [Debug - 6:29:20 AM] no definitions found for name "generate_visualization" of type 'statement' (17:4)
+2026-10-11 06:29:20.847 [info] [Debug - 6:29:20 AM] no definitions found for name "json_array_handler" of type 'statement' (21:4)
+2026-10-11 06:29:20.847 [info] [Debug - 6:29:20 AM] no definitions found for name "flush_to_file" of type 'statement' (21:23)
+2026-10-11 06:29:21.003 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X16sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-0:21
+2026-10-11 06:29:21.005 [info] [Debug - 6:29:21 AM] no definitions found for name "process_trans" of type 'statement' (1:6)
+2026-10-11 06:29:21.403 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X20sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:21.405 [info] [Debug - 6:29:21 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:29:21.406 [info] [Debug - 6:29:21 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:29:21.406 [info] [Debug - 6:29:21 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:29:21.406 [info] [Debug - 6:29:21 AM] no definitions found for name "cursor" of type 'statement' (14:22)
+2026-10-11 06:29:21.407 [info] [Debug - 6:29:21 AM] no definitions found for name "execute" of type 'statement' (16:15)
+2026-10-11 06:29:21.407 [info] [Debug - 6:29:21 AM] no definitions found for name "fetchall" of type 'statement' (18:22)
+2026-10-11 06:29:21.923 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X21sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:22.620 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:22.622 [info] [Debug - 6:29:22 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:29:22.622 [info] [Debug - 6:29:22 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:29:22.623 [info] [Debug - 6:29:22 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:29:22.623 [info] [Debug - 6:29:22 AM] no definitions found for name "pd" of type 'statement' (15:13)
+2026-10-11 06:29:22.623 [info] [Debug - 6:29:22 AM] no definitions found for name "read_sql_query" of type 'statement' (15:16)
+2026-10-11 06:29:22.623 [info] [Debug - 6:29:22 AM] no definitions found for name "params" of type 'statement' (15:48)
+2026-10-11 06:29:24.078 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X23sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:24.862 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X24sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:25.251 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X25sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:26.451 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:26.454 [info] [Debug - 6:29:26 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:29:26.454 [info] [Debug - 6:29:26 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:29:26.455 [info] [Debug - 6:29:26 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:29:26.455 [info] [Debug - 6:29:26 AM] no definitions found for name "pd" of type 'statement' (15:13)
+2026-10-11 06:29:26.455 [info] [Debug - 6:29:26 AM] no definitions found for name "read_sql_query" of type 'statement' (15:16)
+2026-10-11 06:29:26.455 [info] [Debug - 6:29:26 AM] no definitions found for name "params" of type 'statement' (15:48)
+2026-10-11 06:29:27.577 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X21sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:29:28.593 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X23sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:04.981 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 212 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=2:56, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (56) is not in a valid range (0-7) for line 388 ('    """\n').
+
+2026-10-11 06:31:04.984 [info] [Error - 6:31:04 AM] Request textDocument/hover failed.
+2026-10-11 06:31:04.984 [info]   Message: ValueError: `column` parameter (56) is not in a valid range (0-7) for line 388 ('    """\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:31:05.385 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 213 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=6:50, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (50) is not in a valid range (0-9) for line 392 ('    Args:\n').
+
+2026-10-11 06:31:05.386 [info] [Error - 6:31:05 AM] Request textDocument/hover failed.
+2026-10-11 06:31:05.386 [info]   Message: ValueError: `column` parameter (50) is not in a valid range (0-9) for line 392 ('    Args:\n').
+  Code: -32603 
+[object Object]
+2026-10-11 06:31:05.754 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X21sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:06.553 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X20sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:06.556 [info] [Debug - 6:31:06 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:31:06.556 [info] [Debug - 6:31:06 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:31:06.556 [info] [Debug - 6:31:06 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:31:06.556 [info] [Debug - 6:31:06 AM] no definitions found for name "cursor" of type 'statement' (14:22)
+2026-10-11 06:31:06.557 [info] [Debug - 6:31:06 AM] no definitions found for name "execute" of type 'statement' (16:15)
+2026-10-11 06:31:06.557 [info] [Debug - 6:31:06 AM] no definitions found for name "fetchall" of type 'statement' (18:22)
+2026-10-11 06:31:06.944 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X16sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:06.948 [info] [Debug - 6:31:06 AM] no definitions found for name "process_trans" of type 'statement' (1:6)
+2026-10-11 06:31:07.089 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X15sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:07.091 [info] [Debug - 6:31:07 AM] no definitions found for name "init_db" of type 'statement' (6:4)
+2026-10-11 06:31:07.091 [info] [Debug - 6:31:07 AM] no definitions found for name "run_async_batch_pipeline" of type 'statement' (11:10)
+2026-10-11 06:31:07.091 [info] [Debug - 6:31:07 AM] no definitions found for name "MOCK_USER_INPUTS" of type 'statement' (11:35)
+2026-10-11 06:31:07.091 [info] [Debug - 6:31:07 AM] no definitions found for name "batch_size" of type 'statement' (11:53)
+2026-10-11 06:31:07.092 [info] [Debug - 6:31:07 AM] no definitions found for name "generate_visualization" of type 'statement' (17:4)
+2026-10-11 06:31:07.092 [info] [Debug - 6:31:07 AM] no definitions found for name "json_array_handler" of type 'statement' (21:4)
+2026-10-11 06:31:07.092 [info] [Debug - 6:31:07 AM] no definitions found for name "flush_to_file" of type 'statement' (21:23)
+2026-10-11 06:31:07.637 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X14sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:07.641 [info] [Debug - 6:31:07 AM] no definitions found for name "sqlite3" of type 'statement' (7:9)
+2026-10-11 06:31:07.641 [info] [Debug - 6:31:07 AM] no definitions found for name "connect" of type 'statement' (7:17)
+2026-10-11 06:31:07.641 [info] [Debug - 6:31:07 AM] no definitions found for name "DB_NAME" of type 'statement' (7:25)
+2026-10-11 06:31:07.642 [info] [Debug - 6:31:07 AM] no definitions found for name "cursor" of type 'statement' (8:22)
+2026-10-11 06:31:07.642 [info] [Debug - 6:31:07 AM] no definitions found for name "execute" of type 'statement' (12:15)
+2026-10-11 06:31:07.643 [info] [Debug - 6:31:07 AM] no definitions found for name "fetchall" of type 'statement' (17:22)
+2026-10-11 06:31:07.644 [info] [Debug - 6:31:07 AM] no definitions found for name "plt" of type 'statement' (30:4)
+2026-10-11 06:31:07.644 [info] [Debug - 6:31:07 AM] no definitions found for name "figure" of type 'statement' (30:8)
+2026-10-11 06:31:07.644 [info] [Debug - 6:31:07 AM] no definitions found for name "figsize" of type 'statement' (30:15)
+2026-10-11 06:31:07.644 [info] [Debug - 6:31:07 AM] no definitions found for name "plt" of type 'statement' (33:4)
+2026-10-11 06:31:07.644 [info] [Debug - 6:31:07 AM] no definitions found for name "bar" of type 'statement' (33:8)
+2026-10-11 06:31:07.644 [info] [Debug - 6:31:07 AM] no definitions found for name "color" of type 'statement' (33:28)
+2026-10-11 06:31:07.644 [info] [Debug - 6:31:07 AM] no definitions found for name "edgecolor" of type 'statement' (33:45)
+2026-10-11 06:31:07.645 [info] [Debug - 6:31:07 AM] no definitions found for name "plt" of type 'statement' (36:4)
+2026-10-11 06:31:07.645 [info] [Debug - 6:31:07 AM] no definitions found for name "xlabel" of type 'statement' (36:8)
+2026-10-11 06:31:07.645 [info] [Debug - 6:31:07 AM] no definitions found for name "fontsize" of type 'statement' (36:35)
+2026-10-11 06:31:07.645 [info] [Debug - 6:31:07 AM] no definitions found for name "plt" of type 'statement' (37:4)
+2026-10-11 06:31:07.645 [info] [Debug - 6:31:07 AM] no definitions found for name "ylabel" of type 'statement' (37:8)
+2026-10-11 06:31:07.645 [info] [Debug - 6:31:07 AM] no definitions found for name "fontsize" of type 'statement' (37:31)
+2026-10-11 06:31:07.645 [info] [Debug - 6:31:07 AM] no definitions found for name "plt" of type 'statement' (38:4)
+2026-10-11 06:31:07.645 [info] [Debug - 6:31:07 AM] no definitions found for name "title" of type 'statement' (38:8)
+2026-10-11 06:31:07.646 [info] [Debug - 6:31:07 AM] no definitions found for name "fontsize" of type 'statement' (38:52)
+2026-10-11 06:31:07.646 [info] [Debug - 6:31:07 AM] no definitions found for name "plt" of type 'statement' (42:4)
+2026-10-11 06:31:07.646 [info] [Debug - 6:31:07 AM] no definitions found for name "xticks" of type 'statement' (42:8)
+2026-10-11 06:31:07.646 [info] [Debug - 6:31:07 AM] no definitions found for name "rotation" of type 'statement' (42:15)
+2026-10-11 06:31:07.646 [info] [Debug - 6:31:07 AM] no definitions found for name "ha" of type 'statement' (42:28)
+2026-10-11 06:31:07.646 [info] [Debug - 6:31:07 AM] no definitions found for name "plt" of type 'statement' (45:4)
+2026-10-11 06:31:07.646 [info] [Debug - 6:31:07 AM] no definitions found for name "tight_layout" of type 'statement' (45:8)
+2026-10-11 06:31:07.646 [info] [Debug - 6:31:07 AM] no definitions found for name "plt" of type 'statement' (49:4)
+2026-10-11 06:31:07.647 [info] [Debug - 6:31:07 AM] no definitions found for name "savefig" of type 'statement' (49:8)
+2026-10-11 06:31:07.647 [info] [Debug - 6:31:07 AM] no definitions found for name "plt" of type 'statement' (52:4)
+2026-10-11 06:31:07.647 [info] [Debug - 6:31:07 AM] no definitions found for name "close" of type 'statement' (52:8)
+2026-10-11 06:31:07.647 [info] [Debug - 6:31:07 AM] no definitions found for name "logger" of type 'statement' (56:4)
+2026-10-11 06:31:07.647 [info] [Debug - 6:31:07 AM] no definitions found for name "info" of type 'statement' (56:11)
+2026-10-11 06:31:07.647 [info] [Debug - 6:31:07 AM] no definitions found for name "extra" of type 'statement' (56:56)
+2026-10-11 06:31:09.807 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:09.809 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:09.844 [info] [Debug - 6:31:09 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (14:19)
+2026-10-11 06:31:09.856 [info] [Debug - 6:31:09 AM] no definitions found for name "module Field" of type 'module' (16:32)
+2026-10-11 06:31:10.247 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-21:60
+2026-10-11 06:31:10.258 [info] [Debug - 6:31:10 AM] no definitions found for name "module AsyncOpenAI" of type 'module' (14:19)
+2026-10-11 06:31:10.267 [info] [Debug - 6:31:10 AM] no definitions found for name "module Field" of type 'module' (16:32)
+2026-10-11 06:31:14.044 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:14.050 [info] [Debug - 6:31:14 AM] no definitions found for name "logging" of type 'statement' (3:27)
+2026-10-11 06:31:14.050 [info] [Debug - 6:31:14 AM] no definitions found for name "Handler" of type 'statement' (3:35)
+2026-10-11 06:31:14.050 [info] [Debug - 6:31:14 AM] no definitions found for name "__init__" of type 'statement' (8:16)
+2026-10-11 06:31:14.052 [info] [Debug - 6:31:14 AM] no definitions found for name "jsonlogger" of type 'statement' (13:25)
+2026-10-11 06:31:14.052 [info] [Debug - 6:31:14 AM] no definitions found for name "JsonFormatter" of type 'statement' (13:36)
+2026-10-11 06:31:14.053 [info] [Debug - 6:31:14 AM] no definitions found for name "format" of type 'statement' (22:43)
+2026-10-11 06:31:14.069 [info] [Debug - 6:31:14 AM] no definitions found for name "json" of type 'statement' (25:32)
+2026-10-11 06:31:14.069 [info] [Debug - 6:31:14 AM] no definitions found for name "loads" of type 'statement' (25:37)
+2026-10-11 06:31:14.070 [info] [Debug - 6:31:14 AM] no definitions found for name "handleError" of type 'statement' (28:17)
+2026-10-11 06:31:14.071 [info] [Debug - 6:31:14 AM] multiple definitions found for name "encoding" of type 'statement' (33:38):
+ <Name name='encoding', description='param encoding: Optional[str]=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: None=...'>
+<Name name='encoding', description='param encoding: Optional[str]=...'>
+2026-10-11 06:31:14.071 [info] [Debug - 6:31:14 AM] no definitions found for name "json" of type 'statement' (35:12)
+2026-10-11 06:31:14.071 [info] [Debug - 6:31:14 AM] no definitions found for name "dump" of type 'statement' (35:17)
+2026-10-11 06:31:14.072 [info] [Debug - 6:31:14 AM] no definitions found for name "indent" of type 'statement' (35:39)
+2026-10-11 06:31:16.949 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "238"
+
+2026-10-11 06:31:16.951 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "239"
+
+2026-10-11 06:31:18.342 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "240"
+
+2026-10-11 06:31:20.023 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "241"
+
+2026-10-11 06:31:20.026 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.029 [info] [Debug - 6:31:20 AM] no definitions found for name "logging" of type 'statement' (3:9)
+2026-10-11 06:31:20.029 [info] [Debug - 6:31:20 AM] no definitions found for name "getLogger" of type 'statement' (3:17)
+2026-10-11 06:31:20.030 [info] [Debug - 6:31:20 AM] no definitions found for name "setLevel" of type 'statement' (8:7)
+2026-10-11 06:31:20.030 [info] [Debug - 6:31:20 AM] no definitions found for name "logging" of type 'statement' (8:16)
+2026-10-11 06:31:20.031 [info] [Debug - 6:31:20 AM] no definitions found for name "INFO" of type 'statement' (8:24)
+2026-10-11 06:31:20.031 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.031 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "243"
+
+2026-10-11 06:31:20.032 [info] [Debug - 6:31:20 AM] no definitions found for name "JSONArrayListHandler" of type 'statement' (12:21)
+2026-10-11 06:31:20.032 [info] [Debug - 6:31:20 AM] no definitions found for name "logger" of type 'statement' (17:0)
+2026-10-11 06:31:20.032 [info] [Debug - 6:31:20 AM] no definitions found for name "addHandler" of type 'statement' (17:7)
+2026-10-11 06:31:20.033 [info] [Debug - 6:31:20 AM] no definitions found for name "json_array_handler" of type 'statement' (17:18)
+2026-10-11 06:31:20.034 [info] [Debug - 6:31:20 AM] no definitions found for name "AsyncOpenAI" of type 'statement' (1:9)
+2026-10-11 06:31:20.037 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "242"
+
+2026-10-11 06:31:20.037 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "244"
+
+2026-10-11 06:31:20.038 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "247"
+
+2026-10-11 06:31:20.038 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "246"
+
+2026-10-11 06:31:20.039 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "245"
+
+2026-10-11 06:31:20.042 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.046 [info] [Debug - 6:31:20 AM] no definitions found for name "BaseModel" of type 'statement' (3:20)
+2026-10-11 06:31:20.047 [info] [Debug - 6:31:20 AM] no definitions found for name "date" of type 'statement' (7:22)
+2026-10-11 06:31:20.047 [info] [Debug - 6:31:20 AM] no definitions found for name "Field" of type 'statement' (7:29)
+2026-10-11 06:31:20.047 [info] [Debug - 6:31:20 AM] no definitions found for name "description" of type 'statement' (8:8)
+2026-10-11 06:31:20.048 [info] [Debug - 6:31:20 AM] no definitions found for name "Field" of type 'statement' (12:20)
+2026-10-11 06:31:20.048 [info] [Debug - 6:31:20 AM] no definitions found for name "description" of type 'statement' (13:8)
+2026-10-11 06:31:20.049 [info] [Debug - 6:31:20 AM] no definitions found for name "Field" of type 'statement' (17:20)
+2026-10-11 06:31:20.049 [info] [Debug - 6:31:20 AM] no definitions found for name "description" of type 'statement' (18:8)
+2026-10-11 06:31:20.049 [info] [Debug - 6:31:20 AM] no definitions found for name "Field" of type 'statement' (22:28)
+2026-10-11 06:31:20.050 [info] [Debug - 6:31:20 AM] no definitions found for name "description" of type 'statement' (23:8)
+2026-10-11 06:31:20.050 [info] [Debug - 6:31:20 AM] no definitions found for name "Field" of type 'statement' (27:21)
+2026-10-11 06:31:20.050 [info] [Debug - 6:31:20 AM] no definitions found for name "description" of type 'statement' (28:8)
+2026-10-11 06:31:20.051 [info] [Debug - 6:31:20 AM] no definitions found for name "field_validator" of type 'statement' (32:5)
+2026-10-11 06:31:20.051 [info] [Debug - 6:31:20 AM] no definitions found for name "mode" of type 'statement' (32:41)
+2026-10-11 06:31:20.055 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.056 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "248"
+
+2026-10-11 06:31:20.057 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "249"
+
+2026-10-11 06:31:20.057 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "252"
+
+2026-10-11 06:31:20.060 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.062 [info] [Debug - 6:31:20 AM] no definitions found for name "sqlite3" of type 'statement' (9:9)
+2026-10-11 06:31:20.062 [info] [Debug - 6:31:20 AM] no definitions found for name "connect" of type 'statement' (9:17)
+2026-10-11 06:31:20.063 [info] [Debug - 6:31:20 AM] no definitions found for name "execute" of type 'statement' (12:13)
+2026-10-11 06:31:20.063 [info] [Debug - 6:31:20 AM] no definitions found for name "commit" of type 'statement' (25:13)
+2026-10-11 06:31:20.063 [info] [Debug - 6:31:20 AM] no definitions found for name "logger" of type 'statement' (28:4)
+2026-10-11 06:31:20.063 [info] [Debug - 6:31:20 AM] no definitions found for name "info" of type 'statement' (28:11)
+2026-10-11 06:31:20.065 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "250"
+
+2026-10-11 06:31:20.068 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "251"
+
+2026-10-11 06:31:20.068 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "255"
+
+2026-10-11 06:31:20.069 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "254"
+
+2026-10-11 06:31:20.069 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "253"
+
+2026-10-11 06:31:20.074 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X12sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.079 [info] [Debug - 6:31:20 AM] no definitions found for name "logger" of type 'statement' (7:8)
+2026-10-11 06:31:20.079 [info] [Debug - 6:31:20 AM] no definitions found for name "info" of type 'statement' (7:15)
+2026-10-11 06:31:20.079 [info] [Debug - 6:31:20 AM] no definitions found for name "extra" of type 'statement' (7:53)
+2026-10-11 06:31:20.080 [info] [Debug - 6:31:20 AM] no definitions found for name "date" of type 'statement' (10:27)
+2026-10-11 06:31:20.080 [info] [Debug - 6:31:20 AM] no definitions found for name "today" of type 'statement' (10:32)
+2026-10-11 06:31:20.080 [info] [Debug - 6:31:20 AM] no definitions found for name "strftime" of type 'statement' (10:40)
+2026-10-11 06:31:20.081 [info] [Debug - 6:31:20 AM] no definitions found for name "client" of type 'statement' (32:27)
+2026-10-11 06:31:20.082 [info] [Debug - 6:31:20 AM] no definitions found for name "chat" of type 'statement' (32:34)
+2026-10-11 06:31:20.082 [info] [Debug - 6:31:20 AM] no definitions found for name "completions" of type 'statement' (32:39)
+2026-10-11 06:31:20.082 [info] [Debug - 6:31:20 AM] no definitions found for name "create" of type 'statement' (32:51)
+2026-10-11 06:31:20.082 [info] [Debug - 6:31:20 AM] no definitions found for name "model" of type 'statement' (33:12)
+2026-10-11 06:31:20.082 [info] [Debug - 6:31:20 AM] no definitions found for name "messages" of type 'statement' (34:12)
+2026-10-11 06:31:20.082 [info] [Debug - 6:31:20 AM] no definitions found for name "response_format" of type 'statement' (41:12)
+2026-10-11 06:31:20.083 [info] [Debug - 6:31:20 AM] no definitions found for name "choices" of type 'statement' (45:38)
+2026-10-11 06:31:20.083 [info] [Debug - 6:31:20 AM] no definitions found for name "message" of type 'statement' (45:49)
+2026-10-11 06:31:20.083 [info] [Debug - 6:31:20 AM] no definitions found for name "content" of type 'statement' (45:57)
+2026-10-11 06:31:20.084 [info] [Debug - 6:31:20 AM] no definitions found for name "ExpenseSchema" of type 'statement' (49:17)
+2026-10-11 06:31:20.084 [info] [Debug - 6:31:20 AM] no definitions found for name "ExpenseSchema" of type 'statement' (49:33)
+2026-10-11 06:31:20.085 [info] [Debug - 6:31:20 AM] no definitions found for name "model_validate_json" of type 'statement' (49:47)
+2026-10-11 06:31:20.085 [info] [Debug - 6:31:20 AM] no definitions found for name "transaction_date" of type 'statement' (52:27)
+2026-10-11 06:31:20.085 [info] [Debug - 6:31:20 AM] no definitions found for name "isoformat" of type 'statement' (52:44)
+2026-10-11 06:31:20.086 [info] [Debug - 6:31:20 AM] no definitions found for name "aiosqlite" of type 'statement' (56:19)
+2026-10-11 06:31:20.086 [info] [Debug - 6:31:20 AM] no definitions found for name "connect" of type 'statement' (56:29)
+2026-10-11 06:31:20.086 [info] [Debug - 6:31:20 AM] no definitions found for name "DB_NAME" of type 'statement' (56:37)
+2026-10-11 06:31:20.087 [info] [Debug - 6:31:20 AM] no definitions found for name "execute" of type 'statement' (57:21)
+2026-10-11 06:31:20.087 [info] [Debug - 6:31:20 AM] no definitions found for name "amount" of type 'statement' (64:28)
+2026-10-11 06:31:20.087 [info] [Debug - 6:31:20 AM] no definitions found for name "currency" of type 'statement' (65:28)
+2026-10-11 06:31:20.088 [info] [Debug - 6:31:20 AM] no definitions found for name "transaction_type" of type 'statement' (66:28)
+2026-10-11 06:31:20.088 [info] [Debug - 6:31:20 AM] no definitions found for name "narrative" of type 'statement' (67:28)
+2026-10-11 06:31:20.089 [info] [Debug - 6:31:20 AM] no definitions found for name "commit" of type 'statement' (72:21)
+2026-10-11 06:31:20.089 [info] [Debug - 6:31:20 AM] no definitions found for name "logger" of type 'statement' (75:8)
+2026-10-11 06:31:20.089 [info] [Debug - 6:31:20 AM] no definitions found for name "info" of type 'statement' (75:15)
+2026-10-11 06:31:20.089 [info] [Debug - 6:31:20 AM] no definitions found for name "extra" of type 'statement' (77:12)
+2026-10-11 06:31:20.090 [info] [Debug - 6:31:20 AM] no definitions found for name "transaction_type" of type 'statement' (78:36)
+2026-10-11 06:31:20.091 [info] [Debug - 6:31:20 AM] no definitions found for name "amount" of type 'statement' (79:42)
+2026-10-11 06:31:20.091 [info] [Debug - 6:31:20 AM] no definitions found for name "currency" of type 'statement' (80:32)
+2026-10-11 06:31:20.092 [info] [Debug - 6:31:20 AM] no definitions found for name "logger" of type 'statement' (88:8)
+2026-10-11 06:31:20.093 [info] [Debug - 6:31:20 AM] no definitions found for name "error" of type 'statement' (88:15)
+2026-10-11 06:31:20.093 [info] [Debug - 6:31:20 AM] no definitions found for name "extra" of type 'statement' (88:47)
+2026-10-11 06:31:20.096 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X13sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.102 [info] [Debug - 6:31:20 AM] no definitions found for name "logger" of type 'statement' (19:8)
+2026-10-11 06:31:20.102 [info] [Debug - 6:31:20 AM] no definitions found for name "info" of type 'statement' (19:15)
+2026-10-11 06:31:20.103 [info] [Debug - 6:31:20 AM] no definitions found for name "extra" of type 'statement' (19:53)
+2026-10-11 06:31:20.103 [info] [Debug - 6:31:20 AM] no definitions found for name "process_and_store_expense" of type 'statement' (22:17)
+2026-10-11 06:31:20.104 [info] [Debug - 6:31:20 AM] no definitions found for name "asyncio" of type 'statement' (25:14)
+2026-10-11 06:31:20.104 [info] [Debug - 6:31:20 AM] no definitions found for name "gather" of type 'statement' (25:22)
+2026-10-11 06:31:20.105 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "256"
+
+2026-10-11 06:31:20.109 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "257"
+
+2026-10-11 06:31:20.109 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "260"
+
+2026-10-11 06:31:20.110 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "259"
+
+2026-10-11 06:31:20.110 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "258"
+
+2026-10-11 06:31:20.114 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X14sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.119 [info] [Debug - 6:31:20 AM] no definitions found for name "sqlite3" of type 'statement' (7:9)
+2026-10-11 06:31:20.119 [info] [Debug - 6:31:20 AM] no definitions found for name "connect" of type 'statement' (7:17)
+2026-10-11 06:31:20.119 [info] [Debug - 6:31:20 AM] no definitions found for name "DB_NAME" of type 'statement' (7:25)
+2026-10-11 06:31:20.120 [info] [Debug - 6:31:20 AM] no definitions found for name "cursor" of type 'statement' (8:22)
+2026-10-11 06:31:20.121 [info] [Debug - 6:31:20 AM] no definitions found for name "execute" of type 'statement' (12:15)
+2026-10-11 06:31:20.122 [info] [Debug - 6:31:20 AM] no definitions found for name "fetchall" of type 'statement' (17:22)
+2026-10-11 06:31:20.123 [info] [Debug - 6:31:20 AM] no definitions found for name "plt" of type 'statement' (30:4)
+2026-10-11 06:31:20.123 [info] [Debug - 6:31:20 AM] no definitions found for name "figure" of type 'statement' (30:8)
+2026-10-11 06:31:20.124 [info] [Debug - 6:31:20 AM] no definitions found for name "figsize" of type 'statement' (30:15)
+2026-10-11 06:31:20.124 [info] [Debug - 6:31:20 AM] no definitions found for name "plt" of type 'statement' (33:4)
+2026-10-11 06:31:20.125 [info] [Debug - 6:31:20 AM] no definitions found for name "bar" of type 'statement' (33:8)
+2026-10-11 06:31:20.125 [info] [Debug - 6:31:20 AM] no definitions found for name "color" of type 'statement' (33:28)
+2026-10-11 06:31:20.125 [info] [Debug - 6:31:20 AM] no definitions found for name "edgecolor" of type 'statement' (33:45)
+2026-10-11 06:31:20.126 [info] [Debug - 6:31:20 AM] no definitions found for name "plt" of type 'statement' (36:4)
+2026-10-11 06:31:20.126 [info] [Debug - 6:31:20 AM] no definitions found for name "xlabel" of type 'statement' (36:8)
+2026-10-11 06:31:20.126 [info] [Debug - 6:31:20 AM] no definitions found for name "fontsize" of type 'statement' (36:35)
+2026-10-11 06:31:20.127 [info] [Debug - 6:31:20 AM] no definitions found for name "plt" of type 'statement' (37:4)
+2026-10-11 06:31:20.127 [info] [Debug - 6:31:20 AM] no definitions found for name "ylabel" of type 'statement' (37:8)
+2026-10-11 06:31:20.127 [info] [Debug - 6:31:20 AM] no definitions found for name "fontsize" of type 'statement' (37:31)
+2026-10-11 06:31:20.128 [info] [Debug - 6:31:20 AM] no definitions found for name "plt" of type 'statement' (38:4)
+2026-10-11 06:31:20.128 [info] [Debug - 6:31:20 AM] no definitions found for name "title" of type 'statement' (38:8)
+2026-10-11 06:31:20.128 [info] [Debug - 6:31:20 AM] no definitions found for name "fontsize" of type 'statement' (38:52)
+2026-10-11 06:31:20.128 [info] [Debug - 6:31:20 AM] no definitions found for name "plt" of type 'statement' (42:4)
+2026-10-11 06:31:20.129 [info] [Debug - 6:31:20 AM] no definitions found for name "xticks" of type 'statement' (42:8)
+2026-10-11 06:31:20.130 [info] [Debug - 6:31:20 AM] no definitions found for name "rotation" of type 'statement' (42:15)
+2026-10-11 06:31:20.130 [info] [Debug - 6:31:20 AM] no definitions found for name "ha" of type 'statement' (42:28)
+2026-10-11 06:31:20.130 [info] [Debug - 6:31:20 AM] no definitions found for name "plt" of type 'statement' (45:4)
+2026-10-11 06:31:20.131 [info] [Debug - 6:31:20 AM] no definitions found for name "tight_layout" of type 'statement' (45:8)
+2026-10-11 06:31:20.131 [info] [Debug - 6:31:20 AM] no definitions found for name "plt" of type 'statement' (49:4)
+2026-10-11 06:31:20.131 [info] [Debug - 6:31:20 AM] no definitions found for name "savefig" of type 'statement' (49:8)
+2026-10-11 06:31:20.132 [info] [Debug - 6:31:20 AM] no definitions found for name "plt" of type 'statement' (52:4)
+2026-10-11 06:31:20.132 [info] [Debug - 6:31:20 AM] no definitions found for name "close" of type 'statement' (52:8)
+2026-10-11 06:31:20.133 [info] [Debug - 6:31:20 AM] no definitions found for name "logger" of type 'statement' (56:4)
+2026-10-11 06:31:20.133 [info] [Debug - 6:31:20 AM] no definitions found for name "info" of type 'statement' (56:11)
+2026-10-11 06:31:20.133 [info] [Debug - 6:31:20 AM] no definitions found for name "extra" of type 'statement' (56:56)
+2026-10-11 06:31:20.135 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X15sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.138 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "261"
+
+2026-10-11 06:31:20.138 [info] [Debug - 6:31:20 AM] no definitions found for name "init_db" of type 'statement' (6:4)
+2026-10-11 06:31:20.138 [info] [Debug - 6:31:20 AM] no definitions found for name "run_async_batch_pipeline" of type 'statement' (11:10)
+2026-10-11 06:31:20.139 [info] [Debug - 6:31:20 AM] no definitions found for name "MOCK_USER_INPUTS" of type 'statement' (11:35)
+2026-10-11 06:31:20.139 [info] [Debug - 6:31:20 AM] no definitions found for name "batch_size" of type 'statement' (11:53)
+2026-10-11 06:31:20.139 [info] [Debug - 6:31:20 AM] no definitions found for name "generate_visualization" of type 'statement' (17:4)
+2026-10-11 06:31:20.139 [info] [Debug - 6:31:20 AM] no definitions found for name "json_array_handler" of type 'statement' (21:4)
+2026-10-11 06:31:20.140 [info] [Debug - 6:31:20 AM] no definitions found for name "flush_to_file" of type 'statement' (21:23)
+2026-10-11 06:31:20.140 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "262"
+
+2026-10-11 06:31:20.142 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X16sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.144 [info] [Debug - 6:31:20 AM] no definitions found for name "process_trans" of type 'statement' (1:6)
+2026-10-11 06:31:20.149 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X20sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.151 [info] [Debug - 6:31:20 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:31:20.152 [info] [Debug - 6:31:20 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:31:20.152 [info] [Debug - 6:31:20 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:31:20.152 [info] [Debug - 6:31:20 AM] no definitions found for name "cursor" of type 'statement' (14:22)
+2026-10-11 06:31:20.153 [info] [Debug - 6:31:20 AM] no definitions found for name "execute" of type 'statement' (16:15)
+2026-10-11 06:31:20.153 [info] [Debug - 6:31:20 AM] no definitions found for name "fetchall" of type 'statement' (18:22)
+2026-10-11 06:31:20.155 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "264"
+
+2026-10-11 06:31:20.156 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "263"
+
+2026-10-11 06:31:20.156 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "266"
+
+2026-10-11 06:31:20.156 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "265"
+
+2026-10-11 06:31:20.160 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X21sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.163 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "268"
+
+2026-10-11 06:31:20.163 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "267"
+
+2026-10-11 06:31:20.166 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.168 [info] [Debug - 6:31:20 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:31:20.168 [info] [Debug - 6:31:20 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:31:20.169 [info] [Debug - 6:31:20 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:31:20.169 [info] [Debug - 6:31:20 AM] no definitions found for name "pd" of type 'statement' (15:13)
+2026-10-11 06:31:20.169 [info] [Debug - 6:31:20 AM] no definitions found for name "read_sql_query" of type 'statement' (15:16)
+2026-10-11 06:31:20.170 [info] [Debug - 6:31:20 AM] no definitions found for name "params" of type 'statement' (15:48)
+2026-10-11 06:31:20.171 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "270"
+
+2026-10-11 06:31:20.171 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "269"
+
+2026-10-11 06:31:20.172 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "272"
+
+2026-10-11 06:31:20.172 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "271"
+
+2026-10-11 06:31:20.173 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X23sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.175 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X24sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:20.176 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X23sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-0:24
+2026-10-11 06:31:20.258 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X24sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-0:0
+2026-10-11 06:31:21.528 [info] [Debug - 6:31:21 AM] no definitions found for name "lower" of type 'statement' (39:45)
+2026-10-11 06:31:21.528 [info] [Debug - 6:31:21 AM] no definitions found for name "value" of type 'statement' (39:73)
+2026-10-11 06:31:21.528 [info] [Debug - 6:31:21 AM] no definitions found for name "strip" of type 'statement' (39:79)
+2026-10-11 06:31:21.528 [info] [Debug - 6:31:21 AM] no definitions found for name "date" of type 'statement' (40:19)
+2026-10-11 06:31:21.529 [info] [Debug - 6:31:21 AM] no definitions found for name "today" of type 'statement' (40:24)
+2026-10-11 06:31:21.529 [info] [Debug - 6:31:21 AM] no definitions found for name "value" of type 'statement' (43:15)
+2026-10-11 06:31:21.898 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X22sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:21.900 [info] [Debug - 6:31:21 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:31:21.900 [info] [Debug - 6:31:21 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:31:21.901 [info] [Debug - 6:31:21 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:31:21.901 [info] [Debug - 6:31:21 AM] no definitions found for name "pd" of type 'statement' (15:13)
+2026-10-11 06:31:21.901 [info] [Debug - 6:31:21 AM] no definitions found for name "read_sql_query" of type 'statement' (15:16)
+2026-10-11 06:31:21.901 [info] [Debug - 6:31:21 AM] no definitions found for name "params" of type 'statement' (15:48)
+2026-10-11 06:31:23.855 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X21sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:27.695 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X20sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:27.698 [info] [Debug - 6:31:27 AM] no definitions found for name "sqlite3" of type 'statement' (13:9)
+2026-10-11 06:31:27.698 [info] [Debug - 6:31:27 AM] no definitions found for name "connect" of type 'statement' (13:17)
+2026-10-11 06:31:27.698 [info] [Debug - 6:31:27 AM] no definitions found for name "DB_NAME" of type 'statement' (13:25)
+2026-10-11 06:31:27.699 [info] [Debug - 6:31:27 AM] no definitions found for name "cursor" of type 'statement' (14:22)
+2026-10-11 06:31:27.699 [info] [Debug - 6:31:27 AM] no definitions found for name "execute" of type 'statement' (16:15)
+2026-10-11 06:31:27.700 [info] [Debug - 6:31:27 AM] no definitions found for name "fetchall" of type 'statement' (18:22)
+2026-10-11 06:31:31.314 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X16sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:31.316 [info] [Debug - 6:31:31 AM] no definitions found for name "process_trans" of type 'statement' (1:6)
+2026-10-11 06:31:33.043 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-22.us-west-2.vocareum.com/voc/work/W2_package/Demo/Week%202-4%20End%20to%20End%20PipelineF.ipynb#X15sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-11 06:31:33.045 [info] [Debug - 6:31:33 AM] no definitions found for name "init_db" of type 'statement' (6:4)
+2026-10-11 06:31:33.045 [info] [Debug - 6:31:33 AM] no definitions found for name "run_async_batch_pipeline" of type 'statement' (11:10)
+2026-10-11 06:31:33.046 [info] [Debug - 6:31:33 AM] no definitions found for name "MOCK_USER_INPUTS" of type 'statement' (11:35)
+2026-10-11 06:31:33.046 [info] [Debug - 6:31:33 AM] no definitions found for name "batch_size" of type 'statement' (11:53)
+2026-10-11 06:31:33.046 [info] [Debug - 6:31:33 AM] no definitions found for name "generate_visualization" of type 'statement' (17:4)
+2026-10-11 06:31:33.046 [info] [Debug - 6:31:33 AM] no definitions found for name "json_array_handler" of type 'statement' (21:4)
+2026-10-11 06:31:33.046 [info] [Debug - 6:31:33 AM] no definitions found for name "flush_to_file" of type 'statement' (21:23)

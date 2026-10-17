@@ -1,0 +1,16 @@
+2026-10-10 05:16:11.181 [info] 
+
+
+
+
+2026-10-10 05:16:11.199 [info] Extension host agent started.
+2026-10-10 05:16:11.210 [info] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-10-10 05:16:11.224 [info] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-10-10 05:16:18.941 [info] [172.16.16.193][96ffdbc8][ManagementConnection] New connection established.
+2026-10-10 05:16:21.931 [info] [172.16.16.193][b407e278][ExtensionHostConnection] New connection established.
+2026-10-10 05:16:21.934 [info] [172.16.16.193][b407e278][ExtensionHostConnection] <100> Launched Extension Host Process.
+2026-10-10 05:47:24.665 [info] [172.16.16.193][b407e278][ExtensionHostConnection] The client has reconnected.
+2026-10-10 06:02:25.794 [info] [172.16.16.193][b407e278][ExtensionHostConnection] The client has reconnected.
+2026-10-10 06:03:14.594 [info] [172.16.16.193][96ffdbc8][ManagementConnection] The client has reconnected.
+2026-10-10 06:18:29.433 [info] [172.16.16.193][b407e278][ExtensionHostConnection] The client has reconnected.
+2026-10-10 06:37:54.471 [info] [172.16.16.193][96ffdbc8][ManagementConnection] The client has reconnected.

@@ -1,0 +1,70 @@
+code-server (1.103.2, vocproxy-1-3.us-west-2.vocareum.com, server-distro)
+Jupyter Extension Version: 2025.7.0.
+Python Extension Version: 2025.12.0.
+Python Environment Extension not installed.
+Pylance Extension not installed.
+Platform: linux (x64).
+Home = /voc/work
+Temp Storage folder ~/.local/share/code-server/User/globalStorage/ms-toolsai.jupyter/version-2025.7.0
+Workspace folder /voc/work
+05:18:23.040 [info] Telemetry level is off
+05:18:23.040 [info] Experiments are disabled, only manually opted experiments are active.
+05:30:14.524 [info] Starting Kernel (Python Path: /bin/python, Unknown, 3.10.14) for '/Week 2-1 Introduction to Pydantic.ipynb' (disableUI=true)
+05:30:14.529 [warn] Failed to get activated env vars for /bin/python in 543ms
+05:30:14.533 [info] Process Execution: /bin/python -c "import site;print("USER_BASE_VALUE");print(site.USER_BASE);print("USER_BASE_VALUE");"
+05:30:14.553 [info] Process Execution: /bin/python -m pip list
+05:30:15.278 [warn] Failed to get activated env vars for /bin/python in 492ms
+05:30:15.281 [info] Process Execution: /bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+05:30:15.283 [info] Process Execution: /bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v3afa1de647b3bb51e840a768df104797f1d9eddd8.json
+    > cwd: /
+05:30:16.108 [info] Kernel successfully started
+05:30:16.113 [info] Process Execution: /bin/python /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/pythonFiles/printJupyterDataDir.py
+05:30:18.035 [error] Widget Error: Failed to access CDN https://unpkg.com/ after 0 attempt(s), TypeError: Failed to fetch
+05:30:41.025 [info] Restart requested /Week 2-1 Introduction to Pydantic.ipynb
+05:30:41.033 [info] Process Execution: /bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+05:30:41.056 [info] Process Execution: /bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v35851e41998676f30d09b99be42c2b2af1b5847b6.json
+    > cwd: /
+05:30:41.629 [info] Restarted 08357e54-c263-48f9-9437-dba411859ccd
+05:30:51.504 [warn] Cell completed with errors [vu [Error]: No module named 'pydantic_extra_types'
+	at n.execute (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:302:4958)] {
+  ename: 'ModuleNotFoundError',
+  evalue: "No module named 'pydantic_extra_types'",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mModuleNotFoundError\x1B[0m                       Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[2], line 15\x1B[0m\n' +
+      '\x1B[1;32m     12\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m \x1B[38;5;21;01mpydantic\x1B[39;00m \x1B[38;5;28;01mimport\x1B[39;00m ValidationError\n' +
+      '\x1B[1;32m     14\x1B[0m \x1B[38;5;66;03m# Import Currency from pydantic-extra-types to validate standard ISO 4217 currency codes (e.g., "USD")\x1B[39;00m\n' +
+      '\x1B[0;32m---> 15\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m \x1B[38;5;21;01mpydantic_extra_types\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mcurrency_code\x1B[39;00m \x1B[38;5;28;01mimport\x1B[39;00m Currency\n',
+    "\x1B[0;31mModuleNotFoundError\x1B[0m: No module named 'pydantic_extra_types'"
+  ]
+}
+05:31:22.269 [warn] Cell completed with errors [vu [Error]: No module named 'pydantic_extra_types'
+	at n.execute (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:302:4958)] {
+  ename: 'ModuleNotFoundError',
+  evalue: "No module named 'pydantic_extra_types'",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mModuleNotFoundError\x1B[0m                       Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[4], line 15\x1B[0m\n' +
+      '\x1B[1;32m     12\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m \x1B[38;5;21;01mpydantic\x1B[39;00m \x1B[38;5;28;01mimport\x1B[39;00m ValidationError\n' +
+      '\x1B[1;32m     14\x1B[0m \x1B[38;5;66;03m# Import Currency from pydantic-extra-types to validate standard ISO 4217 currency codes (e.g., "USD")\x1B[39;00m\n' +
+      '\x1B[0;32m---> 15\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m \x1B[38;5;21;01mpydantic_extra_types\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mcurrency_code\x1B[39;00m \x1B[38;5;28;01mimport\x1B[39;00m Currency\n',
+    "\x1B[0;31mModuleNotFoundError\x1B[0m: No module named 'pydantic_extra_types'"
+  ]
+}
+05:31:32.266 [info] Restart requested /Week 2-1 Introduction to Pydantic.ipynb
+05:31:32.766 [warn] Failed to get activated env vars for /bin/python in 495ms
+05:31:32.769 [info] Process Execution: /bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+05:31:32.772 [info] Process Execution: /bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v3a3c6f7fc20a9a32585eec9bef4a98739c3dc0020.json
+    > cwd: /
+05:31:33.357 [info] Restarted 08357e54-c263-48f9-9437-dba411859ccd
+06:58:27.322 [info] Starting Kernel (Python Path: /bin/python, Unknown, 3.10.14) for '~/W2_package/Demo/Week 2-3 Introduction to Asyncio.ipynb' (disableUI=false)
+06:58:27.801 [warn] Failed to get activated env vars for /bin/python in 474ms
+06:58:27.804 [info] Process Execution: /bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+06:58:27.807 [info] Process Execution: /bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v3067c9e2b05727325c59aa3a60ed62bc4cd707e7c.json
+    > cwd: ~/W2_package/Demo
+06:58:28.017 [warn] Failed to get activated env vars for /bin/python in 457ms
+06:58:28.020 [info] Process Execution: /bin/python -m pip list
+06:58:28.465 [info] Kernel successfully started
+06:58:29.511 [error] Widget Error: Failed to access CDN https://unpkg.com/ after 0 attempt(s), TypeError: Failed to fetch

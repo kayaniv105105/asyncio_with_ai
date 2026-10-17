@@ -1,0 +1,21 @@
+2026-10-11 06:16:25.662 [info] 
+
+
+
+
+2026-10-11 06:16:25.662 [info] Extension host agent started.
+2026-10-11 06:16:34.793 [info] [172.16.14.1][30c99aa0][ManagementConnection] New connection established.
+2026-10-11 06:16:37.887 [info] [172.16.14.1][d02d0952][ExtensionHostConnection] New connection established.
+2026-10-11 06:16:37.907 [info] [172.16.14.1][d02d0952][ExtensionHostConnection] <97> Launched Extension Host Process.
+2026-10-11 07:54:50.489 [info] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+2026-10-11 07:54:53.327 [info] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+2026-10-11 07:55:04.890 [info] [172.16.14.1][d02d0952][ExtensionHostConnection] The client has reconnected.
+2026-10-11 07:55:04.961 [info] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+2026-10-11 07:56:34.828 [info] [172.16.14.1][30c99aa0][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-10-11 08:37:06.430 [info] [172.16.14.1][30c99aa0][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-10-11 08:37:06.433 [info] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+2026-10-11 08:37:07.953 [info] [172.16.14.1][d02d0952][ExtensionHostConnection] The client has reconnected.
+2026-10-11 08:52:46.989 [info] [172.16.14.1][30c99aa0][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-10-11 09:35:46.638 [info] [172.16.14.1][30c99aa0][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-10-11 09:35:46.640 [info] [172.16.14.1][30c99aa0][ManagementConnection] The client has reconnected.
+2026-10-11 09:35:48.633 [info] [172.16.14.1][d02d0952][ExtensionHostConnection] The client has reconnected.
